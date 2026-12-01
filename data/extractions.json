@@ -1814,5 +1814,71 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/leds-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1333822/000119312526479475/0001193125-26-479475-index.htm",
     "saved_at": "2026-11-29T06:07:57+08:00"
+  },
+  {
+    "cik": "2052053",
+    "company": "Powerlaw Corp.",
+    "accession": "0001213900-26-124958",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says closing the discount between the share price and NAV is the fund's highest priority, with more work to do.",
+        "quote": "Closing the discount between Powerlaw’s share price and NAV is our highest priority, and we recognize there is more work to do."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CEO says the fund has realised net gains across the portfolio since its May listing.",
+        "quote": "Since our May listing, we have realized net gains across the portfolio, launched monthly distributions, repurchased shares and waived remaining lockups early to improve trading liquidity."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CIO says the fund ended the fiscal year with a $666.5 million portfolio across 19 companies.",
+        "quote": "We ended the fiscal year with a $666.5 million investment portfolio spanning 19 companies, including new investments in machine intelligence, space and defense."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites realised gains and a first listed year, but says closing the share price discount needs more work and the price is outside its control."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2052053-0001213900-26-124958.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/ea031383401_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2052053/000121390026124958/0001213900-26-124958-index.htm",
+    "saved_at": "2026-12-02T06:08:36+08:00"
+  },
+  {
+    "cik": "2145371",
+    "company": "Quantum Space, Inc.",
+    "accession": "0001213900-26-124660",
+    "release_date": "2026-11-30",
+    "period_end": "2026-09-30",
+    "period_label": "no quarter given: exhibit 99.1 covers the year ended 31 December 2025",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/2145371-0001213900-26-124660.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
+    "saved_at": "2026-12-02T06:08:36+08:00"
   }
 ]
