@@ -1880,5 +1880,143 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/ea031258801ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/2145371/000121390026124660/0001213900-26-124660-index.htm",
     "saved_at": "2026-12-02T06:08:36+08:00"
+  },
+  {
+    "cik": "1653482",
+    "company": "Gitlab Inc.",
+    "accession": "0001628280-26-076476",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 293.608,
+        "unit": "USD millions",
+        "quote": "Total revenue | 293,608"
+      },
+      "operating_income": {
+        "value": -41.116,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (41,116)"
+      },
+      "net_income": {
+        "value": -19.496,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to GitLab | $ | (19,496)"
+      },
+      "diluted_eps": {
+        "value": -0.12,
+        "unit": "USD per share",
+        "quote": "GAAP net loss per share, diluted | $ | (0.12)"
+      }
+    },
+    "guidance": {
+      "text": "GitLab expects fourth-quarter revenue of $312 million to $314 million and full-year fiscal 2027 revenue of $1,156 million to $1,158 million.",
+      "quote": "Revenue | $312 - $314 | $1,156 - $1,158"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says revenue of $293.6 million rose 20.2% year over year and came in 4.1% ahead of guidance.",
+        "quote": "GitLab delivered an exceptional quarter with revenue of $293.6 million, up 20.2% year-over-year and 4.1% ahead of our guidance."
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The CFO says profitability exceeded the company's expectations.",
+        "quote": "Profitability also exceeded our expectations"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says customer growth and Flex adoption support another increase to the full-year revenue outlook.",
+        "quote": "Stronger customer acquisition, expansion and Flex adoption reinforce our confidence in the business and support another increase to our full-year revenue outlook."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the third quarter was a record bookings quarter, with Net ARR growth of 56% year over year.",
+        "quote": "Q3 was a record bookings quarter, with 56% Net ARR growth year-over-year, our second consecutive quarter of acceleration"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a record bookings quarter and the CFO an exceptional quarter, and both point to a raised revenue outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1653482-0001628280-26-076476.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/gitlab-ex99120261031fy27.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828026076476/0001628280-26-076476-index.htm",
+    "saved_at": "2026-12-03T06:08:35+08:00"
+  },
+  {
+    "cik": "1477720",
+    "company": "Asana, Inc.",
+    "accession": "0001628280-26-076465",
+    "release_date": "2026-12-01",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 219.26,
+        "unit": "USD millions",
+        "quote": "Revenues | $ | 219,260"
+      },
+      "operating_income": {
+        "value": -31.64,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (31,640)"
+      },
+      "net_income": {
+        "value": -33.168,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (33,168)"
+      },
+      "diluted_eps": {
+        "value": -0.14,
+        "unit": "USD per share",
+        "quote": "GAAP net loss per share, diluted | $ | (0.14)"
+      }
+    },
+    "guidance": {
+      "text": "Asana expects fourth-quarter fiscal 2027 revenues of $221 million to $223 million, about 8% growth year over year.",
+      "quote": "Revenues of $221 million to $223 million, representing year-over-year growth of approximately 8%."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says third-quarter revenue exceeded the high end of guidance.",
+        "quote": "Q3 revenue exceeded the high end of our guidance"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says non-GAAP operating margin expanded by about 230 basis points year over year.",
+        "quote": "non-GAAP operating margin expanded approximately 230 basis points year over year"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CFO says lower infrastructure and model costs and cost discipline allow reinvestment while margins expand.",
+        "quote": "Lower infrastructure and model costs, together with continued cost discipline, enable us to reinvest in our agentic applications and still expand margins."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its full-year revenue and non-GAAP operating income guidance.",
+        "quote": "Based on our Q3 performance and outlook, we are raising our full-year revenue and non-GAAP operating income guidance."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the business strengthened again, and the CFO points to revenue above guidance, wider margins and raised full-year guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1477720-0001628280-26-076465.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/0001628280-26-076465-index.htm",
+    "saved_at": "2026-12-03T06:08:35+08:00"
   }
 ]
