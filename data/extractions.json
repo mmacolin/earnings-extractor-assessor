@@ -2018,5 +2018,128 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/asana8-kex991q3fy27.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026076465/0001628280-26-076465-index.htm",
     "saved_at": "2026-12-03T06:08:35+08:00"
+  },
+  {
+    "cik": "1589526",
+    "company": "Blue Bird Corp",
+    "accession": "0001589526-26-000068",
+    "release_date": "2026-12-02",
+    "period_end": "2026-10-03",
+    "period_label": "quarter ended 3 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 602.987,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 602,987"
+      },
+      "operating_income": {
+        "value": 69.361,
+        "unit": "USD millions",
+        "quote": "Operating profit | $ | 69,361"
+      },
+      "net_income": {
+        "value": 49.14,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 49,140"
+      },
+      "diluted_eps": {
+        "value": 1.4,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.40"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the fourth quarter was the best in the company's history, with $603 million in revenue.",
+        "quote": "The fourth quarter was the best in the Company's history, with $603 million in revenue and $80 million of Adj. EBITDA."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2026 brought record full-year revenue of $1.8 billion and record adjusted EBITDA of $252 million.",
+        "quote": "We delivered record full-year revenue of $1.8 billion, record Adj. EBITDA of $252 million, record Adj. Free Cash Flow of $176 million, and we beat our guidance for the 16th consecutive quarter."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says fiscal 2027 will be an investment year, with one-time strategic investments and some near-term industry headwinds.",
+        "quote": "Fiscal 2027 will be an investment year. We are making significant, one-time strategic investments in the Ford stripped chassis program, our ERP and IT systems, the Type C refresh and our Ecotuned EV powertrain"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the year and quarter records, but says fiscal 2027 will be an investment year with near-term headwinds from emissions costs, tariffs and funding timing."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1589526-0001589526-26-000068.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/a2026q4resultsreleaseex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1589526/000158952626000068/0001589526-26-000068-index.htm",
+    "saved_at": "2026-12-04T06:08:00+08:00"
+  },
+  {
+    "cik": "1777393",
+    "company": "ChargePoint Holdings, Inc.",
+    "accession": "0001628280-26-077081",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 120.735,
+        "unit": "USD millions",
+        "quote": "Total revenue | 120,735"
+      },
+      "operating_income": {
+        "value": -23.89,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (23,890)"
+      },
+      "net_income": {
+        "value": -25.204,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (25,204)"
+      },
+      "diluted_eps": {
+        "value": -0.89,
+        "unit": "USD per share",
+        "quote": "Net loss per share, basic and diluted | $ | (0.89)"
+      }
+    },
+    "guidance": {
+      "text": "For the quarter ending 31 January 2027, ChargePoint expects revenue of $110 million to $120 million.",
+      "quote": "For the fourth fiscal quarter ending January 31, 2027, ChargePoint expects revenue of $110 million to $120 million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO says the company achieved positive adjusted EBITDA for the first time, which he calls a historic moment.",
+        "quote": "This is a historic moment for ChargePoint"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO points to double-digit revenue expansion and strong cash generation alongside the first positive adjusted EBITDA.",
+        "quote": "Achieving positive adjusted EBITDA for the first time, in addition to double-digit revenue expansion and strong cash generation, reflects the operational excellence we’ve instilled across our business."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the company enters its next chapter stronger, citing expanding software recurring revenue and new hardware platforms.",
+        "quote": "With expanding software recurring revenue and innovative new hardware platforms, we enter our next chapter stronger, more resilient, and uniquely equipped to lead the electric mobility era."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls the quarter a historic moment and speaks of growth, profitability and strong cash generation without naming a headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1777393-0001628280-26-077081.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/0001628280-26-077081-index.htm",
+    "saved_at": "2026-12-04T06:08:00+08:00"
   }
 ]
