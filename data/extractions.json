@@ -2141,5 +2141,106 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/chpt8-kerfy2027q3exx991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1777393/000162828026077081/0001628280-26-077081-index.htm",
     "saved_at": "2026-12-04T06:08:00+08:00"
+  },
+  {
+    "cik": "1851484",
+    "company": "CITIUS ONCOLOGY, INC.",
+    "accession": "0001213900-26-126483",
+    "release_date": "2026-12-03",
+    "period_end": "2026-11-30",
+    "period_label": "month ended 30 November 2026 (preliminary unit sales only)",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says institutional vial orders and wholesaler purchases of LYMPHIR rose for the second month in a row this quarter.",
+        "quote": "For the second consecutive month this quarter, institutional vial orders and wholesaler purchases of LYMPHIR have risen, which we believe reflects growing underlying demand"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says November was the best month of wholesaler unit sales since launch stocking, and quarter-to-date units already exceed the whole prior quarter.",
+        "quote": "November was our highest month of unit sales to wholesalers since the initial launch stocking period, and with one month remaining in our fiscal first quarter of 2027, unit sales have already surpassed the full fiscal fourth quarter of 2026."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO describes rising orders, growing demand and record monthly unit sales since launch stocking."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1851484-0001213900-26-126483.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
+    "saved_at": "2026-12-05T06:08:02+08:00"
+  },
+  {
+    "cik": "1583708",
+    "company": "SentinelOne, Inc.",
+    "accession": "0001583708-26-000062",
+    "release_date": "2026-12-03",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 314.676,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 314,676"
+      },
+      "operating_income": {
+        "value": -41.259,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (41,259)"
+      },
+      "net_income": {
+        "value": -40.753,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (40,753)"
+      },
+      "diluted_eps": {
+        "value": -0.12,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to Class A and Class B common stockholders, basic and diluted | $ | (0.12)"
+      }
+    },
+    "guidance": {
+      "text": "SentinelOne expects revenue of $326 million for the fourth quarter and $1.209 billion for fiscal year 2027.",
+      "quote": "Revenue | $326 million | $1.209 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The CEO calls Q3 a solid quarter with record third-quarter net new ARR and record profitability.",
+        "quote": "Q3 was another solid quarter for SentinelOne, with record third-quarter net new ARR and record profitability"
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CFO says results beat guidance on all metrics, with 22% revenue growth, 21% ARR growth and a record 14% non-GAAP operating margin.",
+        "quote": "Our third-quarter results exceeded guidance across all top- and bottom-line metrics, with 22% revenue growth, 21% ARR growth, and a record 14% non-GAAP operating margin"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says the company is raising its revenue and operating income outlook for the fiscal year.",
+        "quote": "we are raising our revenue and operating income outlook for the fiscal year."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO and CFO describe a solid, record quarter that beat guidance and say they are raising the outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1583708-0001583708-26-000062.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/0001583708-26-000062-index.htm",
+    "saved_at": "2026-12-05T06:08:02+08:00"
   }
 ]
