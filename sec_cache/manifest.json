@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T18:38:27+08:00",
+  "fetched_at": "2026-12-04T18:47:59+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,115 +16,115 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-03&enddt=2026-12-04",
       "ok": true,
-      "detail": "HTTP 200, 25 KB in 39 ms"
+      "detail": "HTTP 200, 25 KB in 181 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 55 ms"
+      "detail": "HTTP 200, 148 KB in 250 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 15 ms"
+      "detail": "HTTP 200, 156 KB in 129 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 13 ms"
+      "detail": "HTTP 200, 153 KB in 112 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 243 ms"
+      "detail": "HTTP 200, 1 KB in 74 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 18 KB in 66 ms"
+      "detail": "HTTP 200, 18 KB in 42 ms"
     },
     {
       "name": "SentinelOne, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/index.json",
       "ok": true,
-      "detail": "HTTP 200, 6 KB in 66 ms"
+      "detail": "HTTP 200, 6 KB in 29 ms"
     },
     {
       "name": "SentinelOne, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm",
       "ok": true,
-      "detail": "HTTP 200, 446 KB in 82 ms"
+      "detail": "HTTP 200, 446 KB in 40 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 22 ms"
+      "detail": "HTTP 200, 3,175 KB in 174 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 18 ms"
+      "detail": "HTTP 200, 4,447 KB in 184 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 17 ms"
+      "detail": "HTTP 200, 2,745 KB in 170 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 23 ms"
+      "detail": "HTTP 200, 354 KB in 260 ms"
     },
     {
       "name": "SentinelOne, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001583708.json",
       "ok": true,
-      "detail": "HTTP 200, 1,023 KB in 54 ms"
+      "detail": "HTTP 200, 1,023 KB in 61 ms"
     },
     {
       "name": "Keysight Technologies, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601046.json",
       "ok": true,
-      "detail": "HTTP 200, 3,434 KB in 42 ms"
+      "detail": "HTTP 200, 3,434 KB in 145 ms"
     },
     {
       "name": "BUCKLE INC company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000885245.json",
       "ok": true,
-      "detail": "HTTP 200, 2,249 KB in 15 ms"
+      "detail": "HTTP 200, 2,249 KB in 466 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 20 ms"
+      "detail": "HTTP 200, 5,121 KB in 237 ms"
     },
     {
       "name": "Powerlaw Corp. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002052053.json",
       "ok": true,
-      "detail": "HTTP 200, 9 KB in 43 ms"
+      "detail": "HTTP 200, 9 KB in 95 ms"
     },
     {
       "name": "Quantum Space, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002145371.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 15 ms"
+      "detail": "HTTP 200, 1 KB in 190 ms"
     },
     {
       "name": "ChargePoint Holdings, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001777393.json",
       "ok": true,
-      "detail": "HTTP 200, 1,396 KB in 65 ms"
+      "detail": "HTTP 200, 1,396 KB in 93 ms"
     }
   ],
   "files": [
