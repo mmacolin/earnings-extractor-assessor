@@ -2280,5 +2280,140 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/sbr-ex99_1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/710752/000119312526487939/0001193125-26-487939-index.htm",
     "saved_at": "2026-12-06T06:08:06+08:00"
+  },
+  {
+    "cik": "74046",
+    "company": "Oil-Dri Corp of America",
+    "accession": "0001628280-26-077706",
+    "release_date": "2026-12-07",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 127.908,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 127,908 | 100.0 | % | $ | 120,486"
+      },
+      "operating_income": {
+        "value": 17.124,
+        "unit": "USD millions",
+        "quote": "Income from Operations | 17,124 | 13.4 | % | 16,954"
+      },
+      "net_income": {
+        "value": 13.585,
+        "unit": "USD millions",
+        "quote": "Net Income | 13,585 | 10.6 | % | 15,456"
+      },
+      "diluted_eps": {
+        "value": 0.94,
+        "unit": "USD per share",
+        "quote": "Diluted Common | $ | 0.94 | $ | 1.06"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says fiscal 2027 began with solid top-line growth, led by cat litter and animal health products.",
+        "quote": "We began fiscal 2027 with solid top-line growth, led by increased sales of cat litter and animal health products."
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CEO says much higher freight and packaging costs put substantial pressure on gross profit and margins.",
+        "quote": "However, significantly higher freight and packaging costs put substantial pressure on gross profit dollars and margins."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO says net income fell year on year despite price increases, efficiencies and expense control.",
+        "quote": "Even after executing price increases, operational efficiencies, and disciplined expense management, net income decreased year-over-year."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says inflationary pressures persist and the company remains committed to improving its performance.",
+        "quote": "As inflationary pressures persist, we remain committed to improving our performance and advancing our long-term growth strategies."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites solid top-line growth and a record cash position, but calls it a challenging quarter with cost pressure and lower net income."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/74046-0001628280-26-077706.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/odcf27q1ex991-earningsrele.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/74046/000162828026077706/0001628280-26-077706-index.htm",
+    "saved_at": "2026-12-09T06:07:40+08:00"
+  },
+  {
+    "cik": "794170",
+    "company": "Toll Brothers, Inc.",
+    "accession": "0000794170-26-000118",
+    "release_date": "2026-12-07",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 3633.862,
+        "unit": "USD millions",
+        "quote": "Land sales and other | 86,417 | 9,399 | 402,130 | 124,520 3,633,862"
+      },
+      "operating_income": {
+        "value": 463.743,
+        "unit": "USD millions",
+        "quote": "Income from operations | 463,743 | 564,087"
+      },
+      "net_income": {
+        "value": 381.376,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 381,376 | $ | 446,716"
+      },
+      "diluted_eps": {
+        "value": 4.11,
+        "unit": "USD per share",
+        "quote": "Diluted earnings | $ | 4.11 | $ | 4.58"
+      }
+    },
+    "guidance": {
+      "text": "For the first quarter of fiscal 2027 the company expects 1,600 to 1,700 deliveries, and 8,500 to 9,500 for the full fiscal year.",
+      "quote": "Deliveries | 1,600 -1,700 units | 8,500 - 9,500 units"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says the company delivered 3,432 homes in the quarter, generating $3.5 billion of home sales revenues and $4.11 of diluted EPS.",
+        "quote": "In the fourth quarter, we delivered 3,432 homes at an average price of approximately $1,034,000, generating $3.5 billion of home sales revenues, an adjusted gross margin of 25.3% and earnings of $4.11 per diluted share."
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says buyer demand slowed meaningfully in the quarter as mortgage rates rose quickly.",
+        "quote": "During the fourth quarter, we experienced a meaningful slowdown in buyer demand as mortgage rates rapidly increased"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says the land portfolio supports planned community count growth of 8% to 10% in fiscal 2027.",
+        "quote": "supports our planned 8% to 10% community count growth in fiscal 2027"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says the balance sheet remains very strong.",
+        "quote": "Our balance sheet remains very strong."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO calls the results solid and the balance sheet very strong, but describes a meaningful slowdown in buyer demand and a soft housing market."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/794170-0000794170-26-000118.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
+    "saved_at": "2026-12-09T06:07:40+08:00"
   }
 ]
