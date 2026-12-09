@@ -2415,5 +2415,131 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/tol-10312026x8kexh991.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm",
     "saved_at": "2026-12-09T06:07:40+08:00"
+  },
+  {
+    "cik": "1397187",
+    "company": "lululemon athletica inc.",
+    "accession": "0001397187-26-000149",
+    "release_date": "2026-12-08",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 2343.394,
+        "unit": "USD millions",
+        "quote": "Net revenue | $ | 2,343,394"
+      },
+      "operating_income": {
+        "value": 266.183,
+        "unit": "USD millions",
+        "quote": "Income from operations | 266,183"
+      },
+      "net_income": {
+        "value": 191.45,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 191,450"
+      },
+      "diluted_eps": {
+        "value": 1.74,
+        "unit": "USD per share",
+        "quote": "Diluted earnings per share | $ | 1.74"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of 2026 the company expects net revenue of $3.030 billion to $3.130 billion, a decline of 14% to 17%.",
+      "quote": "For the fourth quarter of 2026, the Company expects net revenue to be in the range of $3.030 billion to $3.130 billion, representing a decline of 14% to 17%."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says third-quarter revenue and EPS were ahead of the company's expectations.",
+        "quote": "In the third quarter, we delivered revenue and EPS results ahead of our expectations but recognize we have significant work in front of us to improve the trajectory of our business."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says the full-year outlook is being updated for softer sales during the Cyber Five period, with disciplined cost management.",
+        "quote": "We are updating our full-year outlook to reflect softer sales trends during the Cyber Five period and maintaining a disciplined approach to cost management."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the new leadership team is taking decisive action to reclaim the brand's authority in sweat.",
+        "quote": "Our new leadership team is already taking decisive action to reclaim our authority in sweat and put our guest back at the center of everything we do."
+      }
+    ],
+    "tone": {
+      "label": "cautious",
+      "reason": "The CFO speaks of significant work to improve the trajectory and of softer sales trends, while the CEO stresses urgency and confidence."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1397187-0001397187-26-000149.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm",
+    "saved_at": "2026-12-10T06:07:43+08:00"
+  },
+  {
+    "cik": "1639723",
+    "company": "Navan, Inc.",
+    "accession": "0001628280-26-077939",
+    "release_date": "2026-12-08",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 273.474,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 273,474"
+      },
+      "operating_income": {
+        "value": 1.966,
+        "unit": "USD millions",
+        "quote": "Income (loss) from operations | 1,966"
+      },
+      "net_income": {
+        "value": -9.494,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (9,494)"
+      },
+      "diluted_eps": {
+        "value": -0.04,
+        "unit": "USD per share",
+        "quote": "Basic and diluted net loss per share | $ | (0.04)"
+      }
+    },
+    "guidance": {
+      "text": "For the fourth quarter of fiscal 2027 Navan expects total revenue of $237 million to $239 million, 34% growth at the midpoint.",
+      "quote": "Total revenue in the range of $237 - $239 million, representing year-over-year growth of 34% at the midpoint."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says the quarter brought 40% revenue growth.",
+        "quote": "Q3 demonstrated the strength of our model, with 40% revenue growth, a 19% non-GAAP operating margin and GAAP operating profitability for the first time in Navan’s history"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CFO says the company expects mid-30s% revenue growth in fiscal 2028 with further non-GAAP margin expansion.",
+        "quote": "These results and the revenue contribution we expect from signed customers support our increased FY27 outlook and our preliminary expectation for mid-30s% revenue growth in FY28, alongside further non-GAAP operating margin expansion."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says enterprise momentum is building and customers are giving Navan more of their business.",
+        "quote": "We had a really, really good quarter. Enterprise momentum is building, and customers are trusting Navan with more of their business,"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls it a really, really good quarter and the CFO points to growth, first GAAP operating profit and a raised outlook."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1639723-0001628280-26-077939.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
+    "saved_at": "2026-12-10T06:07:43+08:00"
   }
 ]
