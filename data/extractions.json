@@ -2541,5 +2541,127 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/exhibit991-q327earningspre.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1639723/000162828026077939/0001628280-26-077939-index.htm",
     "saved_at": "2026-12-10T06:07:43+08:00"
+  },
+  {
+    "cik": "796343",
+    "company": "ADOBE INC.",
+    "accession": "0000796343-26-000177",
+    "release_date": "2026-12-09",
+    "period_end": "2026-11-27",
+    "period_label": "quarter ended 27 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 6866,
+        "unit": "USD millions",
+        "quote": "Total revenue | 6,866 | 6,194"
+      },
+      "operating_income": {
+        "value": 2418,
+        "unit": "USD millions",
+        "quote": "Operating income | 2,418 | 2,261"
+      },
+      "net_income": {
+        "value": 1865,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 1,865 | $ | 1,856 | $ | 7,293 | $ | 7,130"
+      },
+      "diluted_eps": {
+        "value": 4.8,
+        "unit": "USD per share",
+        "quote": "Diluted net income per share | $ | 4.80 | $ | 4.45"
+      }
+    },
+    "guidance": {
+      "text": "Adobe targets total revenue of $7.30 billion to $7.35 billion for the first quarter of FY2027.",
+      "quote": "The following table summarizes Adobe’s first quarter FY2027 targets: Total revenue | $7.30 billion to $7.35 billion"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says Adobe delivered record FY26 revenue and beat its revenue and EPS targets.",
+        "quote": "Adobe delivered record FY26 revenue, exceeding our targets for revenue and EPS"
+      },
+      {
+        "id": "M2",
+        "topic": "profit",
+        "claim": "The interim CFO says FY26 closed with record revenue, operating profit and operating cash flow.",
+        "quote": "We closed FY26 with record revenue, operating profit and operating cash flow"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "In FY27 Adobe will invest in AI and growth priorities while targeting about $11 billion in operating cash flow.",
+        "quote": "In FY27, we will invest behind our highest-priority AI and growth initiatives while maintaining financial discipline and targeting approximately $11 billion in operating cash flow."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "Management stresses record revenue, profit and cash flow, beating its targets, and a clear opportunity for durable, profitable growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/796343-0000796343-26-000177.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/0000796343-26-000177-index.htm",
+    "saved_at": "2026-12-11T06:08:52+08:00"
+  },
+  {
+    "cik": "16732",
+    "company": "CAMPBELL'S Co",
+    "accession": "0000016732-26-000040",
+    "release_date": "2026-12-09",
+    "period_end": "2026-11-01",
+    "period_label": "quarter ended 1 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 2643,
+        "unit": "USD millions",
+        "quote": "Net sales | $ | 2,643 | $ | 2,677"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 99,
+        "unit": "USD millions",
+        "quote": "Net earnings attributable to The Campbell's Company | $ | 99 | $ | 194"
+      },
+      "diluted_eps": {
+        "value": 0.3,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | .30 | $ | .65"
+      }
+    },
+    "guidance": {
+      "text": "Campbell's reaffirms its fiscal 2027 outlook, with net sales expected to change by (4)% to (2)% from $9,744 million in FY26.",
+      "quote": "Net Sales | $9,744 | (4)% to (2)%"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "outlook",
+        "claim": "The CEO says first-quarter results slightly beat expectations and the full-year outlook is reaffirmed.",
+        "quote": "Our first quarter results slightly exceeded our expectations, and we are reaffirming our full-year outlook"
+      },
+      {
+        "id": "M2",
+        "topic": "other",
+        "claim": "The CEO says the teams are making progress amid a dynamic consumer and inflationary backdrop.",
+        "quote": "Amid a dynamic consumer and inflationary backdrop, our teams are making progress, responding with continued urgency, focus, and accountability."
+      },
+      {
+        "id": "M3",
+        "topic": "margins",
+        "claim": "The CEO says much work remains but is confident the decisions will improve sales, rebuild margins and strengthen the balance sheet.",
+        "quote": "We know that much work remains. However, I am confident that we are making the right decisions to improve our top line, rebuild our margins, and strengthen our balance sheet"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO notes results slightly beat expectations but also cites an inflationary backdrop and says much work remains."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/16732-0000016732-26-000040.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/0000016732-26-000040-index.htm",
+    "saved_at": "2026-12-11T06:08:52+08:00"
   }
 ]
