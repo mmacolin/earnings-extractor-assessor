@@ -2663,5 +2663,133 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/exhibit991-q12027.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/16732/000001673226000040/0000016732-26-000040-index.htm",
     "saved_at": "2026-12-11T06:08:52+08:00"
+  },
+  {
+    "cik": "2124080",
+    "company": "Aspen Neuroscience, Inc.",
+    "accession": "0002124080-26-000003",
+    "release_date": "2026-12-10",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": {
+        "value": -24.73,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (24,730)"
+      },
+      "net_income": {
+        "value": -24.246,
+        "unit": "USD millions",
+        "quote": "Net loss | $ (24,246)"
+      },
+      "diluted_eps": {
+        "value": -18.5,
+        "unit": "USD per share",
+        "quote": "Net loss per common share, basic and diluted | $ (18.50)"
+      }
+    },
+    "guidance": {
+      "text": "Aspen expects its cash, marketable securities and net IPO proceeds to fund operations into the second half of 2028.",
+      "quote": "Aspen expects its existing cash, cash equivalents, and marketable securities, together with net IPO proceeds, to fund operations into the second half of 2028."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the quarter was a period of important progress towards Phase 3 and a public listing.",
+        "quote": "The third quarter marked an important period of progress for Aspen as we continued advancing sasineprocel toward Phase 3 development and prepared for our transition to a publicly traded company"
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says that, after the IPO, Aspen is well placed for its next stage of growth.",
+        "quote": "we believe Aspen is well-positioned to execute on our next stage of growth"
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Research and development expenses roughly doubled, driven by development and personnel costs.",
+        "quote": "Research and development expenses were $18.4 million for the three months ended September 30, 2026, compared to $9.7 million for the same period in 2025, primarily driven by increased development costs and higher personnel costs."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects to begin dosing patients in its Phase 3 trial in the second half of 2027.",
+        "quote": "The Company currently expects initial patient dosing in the second half of 2027."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of important progress, encouraging clinical observations and being well-positioned for the next stage of growth."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/2124080-0002124080-26-000003.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/na-ex99_1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2124080/000212408026000003/0002124080-26-000003-index.htm",
+    "saved_at": "2026-12-12T06:08:54+08:00"
+  },
+  {
+    "cik": "807863",
+    "company": "MITEK SYSTEMS INC",
+    "accession": "0000807863-26-000048",
+    "release_date": "2026-12-10",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 47.519,
+        "unit": "USD millions",
+        "quote": "Total revenue | 47,519"
+      },
+      "operating_income": {
+        "value": 4.396,
+        "unit": "USD millions",
+        "quote": "Operating income | 4,396"
+      },
+      "net_income": {
+        "value": 3.935,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 3,935"
+      },
+      "diluted_eps": {
+        "value": 0.08,
+        "unit": "USD per share",
+        "quote": "Net income per share—diluted | $ | 0.08"
+      }
+    },
+    "guidance": {
+      "text": "Mitek guides total revenue of $209 to $219 million for fiscal 2027 and $51 to $53 million for the first quarter of fiscal 2027.",
+      "quote": "Total revenue | $209 - $219 million | $51 - $53 million"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says Mitek beat its outlook with record fiscal 2026 revenue of over $200 million.",
+        "quote": "We exceeded our outlook, delivering record revenue of over $200 million."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says Fraud and Identity SaaS revenue grew 24% and the segment is now the majority of revenue.",
+        "quote": "Our Fraud and Identity SaaS revenue grew 24%, and Fraud and Identity now represents the majority of our revenue"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CEO says fiscal 2027 will focus on growth and reinvestment, with confidence in solid Fraud and Identity SaaS growth.",
+        "quote": "Together, these indicators give us confidence in our ability to deliver solid Fraud and Identity SaaS growth, while reinvesting in the business to create long-term shareholder value."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO speaks of record revenue, beating the outlook and entering fiscal 2027 from a position of strength."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/807863-0000807863-26-000048.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/mitk-20260930xexx991xq426e.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/0000807863-26-000048-index.htm",
+    "saved_at": "2026-12-12T06:08:54+08:00"
   }
 ]

@@ -1,0 +1,411 @@
+Company: MITEK SYSTEMS INC (CIK 807863)
+Accession: 0000807863-26-000048
+Results released: 2026-12-10
+Press release: https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/mitk-20260930xexx991xq426e.htm
+Filing: https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/0000807863-26-000048-index.htm
+Saved: 2026-12-12T06:08:54+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 mitk-20260930xexx991xq426e.htm EX-99.1
+Mitek Reports Record Fiscal 2026 Revenue of Over $200 Million;
+Fraud and Identity Revenue Grows 22%
+Fiscal 2026 revenue of $200.6 million, up 12% year-over-year
+Fiscal 2026 Fraud and Identity revenue up 22%, led by 24% SaaS growth
+Returned $22 million to shareholders through share repurchases in fiscal 2026
+Repaid the remaining $48.1 million term loan balance on December 8, 2026
+SAN DIEGO, Calif. - December 10, 2026 - Mitek Systems, Inc. (NASDAQ: MITK), a global leader in digital identity verification and fraud prevention, today reported financial results for its fourth quarter and fiscal year ended September 30, 2026.
+“Fiscal 2026 was the year our Unify and Grow strategy showed up in the numbers. We exceeded our outlook, delivering record revenue of over $200 million. Our Fraud and Identity SaaS revenue grew 24%, and Fraud and Identity now represents the majority of our revenue, supported by our relatively stable cash-generative Check Verification product portfolio,” said Ed West, Chief Executive Officer of Mitek.
+“As AI accelerates and software increasingly acts on behalf of people, trust becomes more important than ever. Mitek operates at that critical moment of trust in digital interactions. Fraudsters are leveraging AI to produce deepfakes, synthetic identities and automated attacks at unprecedented speed and scale. Institutions increasingly need to know not only who their customers are, but who or what is acting on their behalf. That starts with a verified identity.
+“Trust is what our customers expect and what consumers demand from the institutions they interact with. It cannot be manufactured, and there are no shortcuts to earning it. Our ability to deliver that trust is built on decades of expertise and intelligence derived from the billions of checks, identity documents and biometric transactions that we process each year. Our proprietary consortium network, now covering over 70% of U.S. checking accounts, combined with our identity verification, authentication, fraud detection and biometric capabilities, positions us well to meet the growing need for trust in an increasingly digital and agentic world.
+“In fiscal 2027, our focus is Grow and Invest. We enter the year from a position of strength, with more than 40% growth in our committed book of Fraud and Identity SaaS contracts in fiscal 2026 and rising demand for our capabilities across the customer lifecycle. Together, these indicators give us confidence in our ability to deliver solid Fraud and Identity SaaS growth, while reinvesting in the business to create long-term shareholder value.”
+Fiscal 2026 Full Year Financial Highlights
+GAAP
+•Total revenue of $200.6 million was a 12% increase year-over-year, compared to $179.7 million a year ago.
+•Fraud and Identity Solutions SaaS revenue of $89.5 million was a 24% increase year-over-year, compared to $72.4 million a year ago.
+•Total SaaS revenue of $94.7 million was a 23% increase year-over-year, compared to $77.0 million a year ago.
+•GAAP gross profit was $154.9 million, compared to $140.2 million a year ago.
+•GAAP gross profit margin was 77.2%, compared to 78.0% a year ago.
+•GAAP net income was $24.6 million, compared to $8.8 million a year ago.
+•GAAP net income per diluted share was $0.50, compared to $0.19 a year ago.
+•Net cash provided by operating activities was $61.6 million, compared to $55.3 million a year ago.
+•Total cash and investments of $121.6 million at September 30, 2026, was a decrease of $74.9 million from $196.5 million at September 30, 2025; the retirement of the $155 million Convertible Senior Notes was the primary contributor to the decrease.
+Non-GAAP
+•Non-GAAP gross profit was $168.7 million, compared to $153.6 million a year ago.
+•Non-GAAP gross profit margin was 84.1%, compared to 85.5% a year ago.
+•Adjusted EBITDA was $69.6 million, compared to $53.9 million a year ago, an increase of 29%.
+•Adjusted EBITDA margin was 34.7%, compared to 30.0% a year ago.
+•Non-GAAP net income was $57.2 million, compared to $44.7 million a year ago, an increase of 28%.
+•Non-GAAP net income per diluted share was $1.16, compared to $0.95 a year ago, an increase of 22%.
+•Free cash flow was $54.0 million, compared to $54.2 million a year ago.
+Fiscal 2026 Fourth Quarter Financial Highlights
+GAAP
+•Total revenue of $47.5 million was a 6% increase year-over-year, compared to $44.8 million a year ago.
+•Fraud and Identity Solutions SaaS revenue of $23.8 million was an 18% increase year-over-year, compared to $20.2 million a year ago.
+•Total SaaS revenue of $25.1 million was an 18% increase year-over-year, compared to $21.3 million a year ago.
+•GAAP gross profit was $36.1 million, compared to $34.6 million a year ago.
+•GAAP gross profit margin was 76.0%, compared to 77.2% a year ago.
+•GAAP net income was $3.9 million, compared to $1.9 million a year ago.
+•GAAP net income per diluted share was $0.08, compared to $0.04 a year ago.
+•Net cash provided by operating activities was $27.4 million, compared to $19.5 million a year ago.
+Non-GAAP
+•Non-GAAP gross profit was $39.7 million, compared to $37.6 million a year ago.
+•Non-GAAP gross profit margin was 83.5%, compared to 84.0% a year ago.
+•Adjusted EBITDA was $13.3 million, compared to $12.9 million a year ago, an increase of 3%.
+•Adjusted EBITDA margin was 27.9%, compared to 28.7% a year ago.
+•Non-GAAP net income was $9.5 million, compared to $11.1 million a year ago, a decrease of 14%.
+•Non-GAAP net income per diluted share was $0.19, compared to $0.24 a year ago, a decrease of 18%.
+•Free cash flow was $24.6 million, compared to $19.2 million a year ago.
+Subsequent Event
+On December 8, 2026, subsequent to fiscal year end, Mitek repaid in full the remaining $48.1 million principal balance of its term loan. The balance was $48.8 million at September 30, 2026, reflecting $50.0 million of term loan proceeds received in fiscal 2026, less $1.25 million of principal repayments during the year. Mitek made a further principal payment of $625 thousand in November 2026, reducing the balance to $48.1 million before the payoff. The repayment is not reflected in the Company’s consolidated balance sheet as of September 30, 2026, and will be reflected in the Company’s results for the first quarter of fiscal 2027.
+Guidance
+Guidance includes non-GAAP financial measures. Mitek is introducing its financial guidance for fiscal year 2027, ending September 30, 2027, and for the first quarter of fiscal 2027, ending December 31, 2026, as follows:
+Full Year FY27 | Q1 FY27
+Guidance | Guidance
+Total revenue | $209 - $219 million | $51 - $53 million
+Y/Y % growth | 4% - 9% | 15% - 20%
+Fraud & Identity solutions SaaS revenue (1) | $106 - $109 million
+Y/Y % growth | 18% - 22%
+Non-GAAP gross profit margin (2) | 80% - 83%
+Adjusted EBITDA margin % (2) | 30% - 33%
+(1)See revenue categorizations as presented in the “Disaggregation of Revenue by Product and Type”.
+(2)See 'Note Regarding Use of Non-GAAP Financial Measures'.
+Conference Call Information
+Mitek management will host a conference call and live webcast for analysts and investors today at 2 p.m. PT (5 p.m. ET) to discuss the Company’s financial results for the fourth quarter of fiscal 2026. To join the webcast, visit our Investor Relations website at https://investors.miteksystems.com.
+Participants may also dial +1 800-717-1738 (U.S. and Canada) or +1 646-307-1865 (International) to access the call. A dial-in replay will be available for one week by dialing +1 844-512-2921 (U.S. and Canada) or +1 412-317-6671 (International) and entering the passcode 1141184. An archived webcast replay will remain accessible for one year on Mitek’s Investor Relations website.
+About Mitek Systems, Inc.
+Mitek Systems protects what’s real across digital interactions in a world of evolving threats. Mitek helps businesses verify identities, prevent fraud before it happens, and deliver secure, seamless digital experiences in the face of rapidly advancing AI-generated threats. From account opening to authentication and deposit, Mitek’s technology safeguards critical digital interactions. More than 7,000 organizations rely on Mitek to protect their most important customer connections and stay ahead of emerging risks. Learn more at www.miteksystems.com. [(MITK-F)]
+Follow Mitek on LinkedIn and YouTube, and read Mitek’s latest blog posts here.
+Notice Regarding Forward-Looking Statements
+Statements contained in this news release relating to the Company or its management’s intentions, hopes, beliefs, expectations or predictions of the future, including, but not limited to, statements relating to the Company’s fiscal 2027 guidance, are forward-looking statements. Such forward-looking statements are subject to a number of risks and uncertainties, including, but not limited to, risks related to the Company’s ability to withstand negative conditions in the global economy, a lack of demand for or market acceptance of the Company’s products, the Company’s ability to continue to develop, produce and introduce innovative new products in a timely manner, the Company’s ability to capitalize on a growing market, quarterly variations in revenue, the profitability of certain sectors of the Company, the performance of the Company’s growth initiatives, the outcome of any pending or threatened litigation or investigation, and the timing of the implementation and launch of the Company’s products by the Company’s signed customers.
+Additional risks and uncertainties faced by the Company are contained from time to time in the Company’s filings with the U.S. Securities and Exchange Commission (SEC), including, but not limited to, the Company’s Annual Report on Form 10-K for the fiscal year ended September 30, 2026, as filed with the SEC on December 10, 2026 and its quarterly reports on Form 10-Q and current reports on Form 8-K, which you may obtain for free on the SEC’s website at www.sec.gov. Collectively, these risks and uncertainties could cause the Company’s actual results to differ materially from those projected in its forward-looking statements and you are cautioned not to place undue reliance on these forward-looking statements, which speak only as of the date hereof. The Company disclaims any intention or obligation to update, amend or clarify these forward-looking statements, whether as a result of new information, future events or otherwise, except as may be required under applicable securities laws.
+Investor Contacts:
+Ryan Flanagan Michael Holder
+ICR for Mitek Systems SVP, Finance and Investor Relations
+ir@miteksystems.com mholder@miteksystems.com
+Note Regarding Use of Non-GAAP Financial Measures
+This news release contains non-U.S. generally accepted accounting principles (“GAAP”) financial measures for adjusted EBITDA, adjusted EBITDA margin, non-GAAP cost of revenue, non-GAAP gross profit, non-GAAP gross profit margin, non-GAAP net income per basic share, non-GAAP net income per diluted share, non-GAAP free cash flow, and non-GAAP operating expense that excludes stock-based compensation expense, litigation and other legal costs, executive and other transition costs, and non-recurring audit fees; adjusted EBITDA, which additionally excludes depreciation and amortization expense, amortization of acquired intangible assets and restructuring costs; and non-GAAP net income which additionally excludes amortization of acquisition-related intangibles, restructuring costs, amortization of debt discount and issuance costs, income tax effect of pre-tax adjustments, and cash tax difference. These financial measures are not calculated in accordance with GAAP and are not based on any comprehensive set of accounting rules or principles. In evaluating the Company’s performance, management uses certain non-GAAP financial measures to supplement financial statements prepared under GAAP. Management believes these non-GAAP financial measures provide a useful measure of the Company’s operating results, a meaningful comparison with historical results and with the results of other companies, and insight into the Company’s ongoing operating performance. Further, management and the Board of Directors of the Company utilize these non-GAAP financial measures to gain a better understanding of the
+Company’s comparative operating performance from period-to-period and as a basis for planning and forecasting future periods. Management believes these non-GAAP financial measures, when read in conjunction with the Company’s GAAP financial statements, are useful to investors because they provide a basis for meaningful period-to-period comparisons of the Company’s ongoing operating results, including results of operations against investor and analyst financial models, which helps identify trends in the Company’s underlying business and provides a better understanding of how management plans and measures the Company’s underlying business.
+The Company has not provided a reconciliation of its forward outlook for non-GAAP adjusted EBITDA margin or non-GAAP gross profit margin with their most directly comparable forward-looking GAAP measures, GAAP net income margin and GAAP gross profit margin, respectively, in reliance on the unreasonable efforts exception provided under Item 10(e)(1)(i)(B) of Regulation S-K. The Company is unable, without unreasonable efforts, to quantify stock-based compensation expense, which is excluded from non-GAAP measures, as it requires additional inputs such as the number of shares granted and market prices that are not ascertainable due to the volatility of the Company’s share price. Additionally, a significant portion of the Company’s operations are in foreign countries and the transactional currencies are primarily Euros and British pound sterling and the Company is not able to predict fluctuations in those currencies without unreasonable efforts. These non-GAAP measures also exclude litigation and other legal costs, executive and other transition costs, non-recurring audit fees, and restructuring costs. While certain of these additional items may be estimable for future periods, the Company is unable to provide a complete quantitative reconciliation of the forward-looking measures without unreasonable efforts, and expects the foregoing excluded items may have a potentially significant impact on future GAAP financial results.
+We define free cash flow as net cash provided by operating activities, less cash used for purchases of property and equipment. We define free cash flow margin as free cash flow as a percentage of revenue. In addition to the reasons stated above, we believe that free cash flow is useful to investors as a liquidity measure because it measures our ability to generate or use cash in excess of our capital investments in property and equipment in order to enhance the strength of our balance sheet and further invest in our business and potential strategic initiatives. A limitation of the utility of free cash flow as a measure of our liquidity is that it does not represent the total increase or decrease in our cash balance for the period. We use free cash flow in conjunction with traditional U.S. GAAP measures as part of our overall assessment of our liquidity, including the preparation of our annual operating budget and quarterly forecasts and to evaluate the effectiveness of our business strategies. There are a number of limitations related to the use of free cash flow as compared to net cash provided by operating activities, including that free cash flow includes capital expenditures, the benefits of which are realized in periods subsequent to those when expenditures are made. We may refer to certain financial metrics on a Last Twelve Months (“LTM”) basis. LTM figures represent the sum of the most recently reported four fiscal quarters and are used to provide a view of the company's financial performance over the past year.
+Mitek encourages investors to review the related GAAP financial measures and the reconciliation of these non-GAAP financial measures to their most directly comparable GAAP financial measures, which it includes in press releases announcing quarterly financial results, including this press release, and not to rely on any single financial measure to evaluate Mitek’s business.
+MITEK SYSTEMS, INC.
+CONSOLIDATED STATEMENTS OF OPERATIONS AND COMPREHENSIVE INCOME
+(amounts in thousands except per share data)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Revenue
+Software license | $ | 15,089 | $ | 15,894 | $ | 75,654 | $ | 74,086
+SaaS, maintenance, and other | 32,430 | 28,885 | 124,988 | 105,605
+Total revenue | 47,519 | 44,779 | 200,642 | 179,691
+Operating costs and expenses
+Cost of revenue—software license (exclusive of depreciation & amortization) | 31 | 82 | 157 | 218
+Cost of revenue—SaaS, maintenance, and other (exclusive of depreciation & amortization) | 8,127 | 7,208 | 33,145 | 26,569
+Selling and marketing | 9,439 | 10,154 | 37,214 | 41,516
+Research and development | 9,072 | 8,235 | 32,071 | 35,284
+General and administrative | 13,156 | 11,082 | 49,400 | 44,332
+Amortization of acquired intangibles and acquisition-related costs | 3,298 | 3,325 | 13,211 | 14,142
+Restructuring costs | — | 3 | 515 | 840
+Total operating costs and expenses | 43,123 | 40,089 | 165,713 | 162,901
+Operating income | 4,396 | 4,690 | 34,929 | 16,790
+Interest expense | 725 | 2,505 | 5,438 | 9,779
+Other income, net | 808 | 1,120 | 3,292 | 4,598
+Income before income taxes | 4,479 | 3,305 | 32,783 | 11,609
+Income tax provision | (544) | (1,445) | (8,173) | (2,813)
+Net income | $ | 3,935 | $ | 1,860 | $ | 24,610 | $ | 8,796
+Net income per share—basic | $ | 0.09 | $ | 0.04 | $ | 0.54 | $ | 0.19
+Net income per share—diluted | $ | 0.08 | $ | 0.04 | $ | 0.50 | $ | 0.19
+Shares used in calculating net income per share—basic | 45,298 | 45,960 | 45,308 | 45,716
+Shares used in calculating net income per share—diluted | 49,391 | 47,323 | 49,205 | 46,926
+Comprehensive income
+Net income | $ | 3,935 | $ | 1,860 | $ | 24,610 | $ | 8,796
+Other comprehensive income (loss), net of tax
+Foreign currency translation adjustment | 57 | (1,778) | (3,227) | 2,956
+Unrealized gain (loss) on investments, net of tax benefit (provision) of $—, $(8), $22, and $21 | (29) | 24 | (79) | (68)
+Other comprehensive income (loss), net of tax | 28 | (1,754) | (3,306) | 2,888
+Comprehensive income | $ | 3,963 | $ | 106 | $ | 21,304 | $ | 11,684
+MITEK SYSTEMS, INC.
+CONSOLIDATED BALANCE SHEETS
+(amounts in thousands except share data)
+September 30, 2026 | September 30, 2025
+ASSETS
+Current assets:
+Cash and cash equivalents | $ | 111,444 | $ | 154,153
+Short-term investments | 5,666 | 38,858
+Accounts receivable, net | 36,620 | 36,811
+Contract assets, current portion | 9,541 | 12,687
+Prepaid expenses | 8,854 | 3,050
+Other current assets | 4,531 | 2,935
+Total current assets | 176,656 | 248,494
+Long-term investments | 4,493 | 3,464
+Property and equipment, net | 7,958 | 2,314
+Right-of-use assets | 1,772 | 2,624
+Intangible assets, net | 26,274 | 39,799
+Goodwill | 131,465 | 133,457
+Deferred income tax assets | 20,899 | 25,334
+Contract assets, non-current portion | 1,688 | 1,405
+Other non-current assets | 4,444 | 2,218
+Total assets | $ | 375,649 | $ | 459,109
+LIABILITIES AND STOCKHOLDERS’ EQUITY
+Current liabilities:
+Accounts payable | $ | 5,255 | $ | 3,874
+Accrued payroll and related taxes | 18,509 | 16,837
+Deferred revenue, current portion | 34,751 | 29,061
+Lease liabilities, current portion | 850 | 890
+Convertible senior notes | — | 152,216
+Current portion of term loan | 3,125 | —
+Other current liabilities | 2,121 | 6,156
+Total current liabilities | 64,611 | 209,034
+Deferred revenue, non-current portion | 479 | 1,085
+Long-term portion of term loan | 45,625 | —
+Lease liabilities, non-current portion | 1,215 | 2,080
+Other non-current liabilities | 6,632 | 6,652
+Total liabilities | 118,562 | 218,851
+Stockholders’ equity:
+Preferred stock, $0.001 par value, 1,000,000 shares authorized, none issued and outstanding | — | —
+Common stock, $0.001 par value, 120,000,000 shares authorized, 45,210,165 and 45,636,531 issued and outstanding, as of September 30, 2026 and 2025, respectively | 45 | 46
+Additional paid-in capital | 283,172 | 265,835
+Accumulated other comprehensive income (loss) | (2,720) | 586
+Accumulated deficit | (23,410) | (26,209)
+Total stockholders’ equity | 257,087 | 240,258
+Total liabilities and stockholders’ equity | $ | 375,649 | $ | 459,109
+MITEK SYSTEMS, INC.
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(amounts in thousands)
+Twelve Months Ended September 30,
+2026 | 2025
+Operating activities:
+Net income | $ | 24,610 | $ | 8,796
+Adjustments to reconcile net income to net cash provided by operating activities:
+Stock-based compensation expense | 17,429 | 16,810
+Loss on extinguishment of revolving credit line | — | 309
+Amortization of acquired intangible assets | 13,211 | 14,143
+Amortization of costs capitalized to obtain revenue contracts | 3,226 | 1,896
+Depreciation and amortization expense | 1,911 | 1,315
+Bad debt expense | 809 | 803
+Amortization of investment premiums & other | (404) | (1,107)
+Accretion and amortization on convertible senior notes | 3,034 | 8,614
+Deferred taxes | 4,018 | (9,576)
+Changes in assets and liabilities, net of acquisitions:
+Accounts receivable | (775) | (5,697)
+Contract assets | 2,781 | 5,489
+Other assets | (12,917) | (1,293)
+Accounts payable | 1,394 | (3,371)
+Accrued payroll and related taxes | 1,785 | 6,362
+Income taxes payable | (2,654) | 2,530
+Deferred revenue | 5,247 | 7,949
+Other liabilities | (1,099) | 1,368
+Net cash provided by operating activities | 61,606 | 55,340
+Investing activities:
+Purchases of investments | (13,740) | (40,610)
+Maturities of investments | 40,171 | 46,250
+Sales of investments | 6,035 | 1,350
+Purchases of property and equipment, net | (7,577) | (1,155)
+Net cash provided by investing activities | 24,889 | 5,835
+Financing activities:
+Proceeds from term loan | 50,000 | —
+Repayments of term loan | (1,250) | —
+Repayments of convertible senior notes | (155,250) | —
+Payment of debt issuance costs | — | (224)
+Proceeds from the exercise of share-based payment awards | 2,923 | 1,701
+Repurchases and retirements of common stock | (21,813) | (4,738)
+Payment of tax withholding obligations related to net share settlements of equity awards | (3,014) | —
+Proceeds from other borrowings | 442 | 1,691
+Principal payments on other borrowings | (277) | (276)
+Net cash used in financing activities | (128,239) | (1,846)
+Foreign currency effect on cash and cash equivalents | (965) | 1,368
+Net increase (decrease) in cash and cash equivalents | (42,709) | 60,697
+Cash and cash equivalents at beginning of period | 154,153 | 93,456
+Cash and cash equivalents at end of period | $ | 111,444 | $ | 154,153
+Supplemental disclosures of cash flow information:
+Cash paid for interest | $ | 2,254 | $ | 1,164
+Cash paid for income taxes | $ | 11,416 | $ | 9,087
+Supplemental disclosures of non-cash investing and financing activities:
+Unrealized holding gain (loss) on available-for-sale investments | $ | (79) | $ | (68)
+MITEK SYSTEMS, INC.
+DISAGGREGATION OF REVENUE BY PRODUCT AND TYPE
+(amounts in thousands)
+Three Months Ended September 30, | Increase (Decrease) | Twelve Months Ended September 30, | Increase (Decrease)
+2026 | 2025 | % | 2026 | 2025 | %
+Fraud and Identity Solutions
+SaaS | $ | 23,811 | $ | 20,232 | 18 | % | $ | 89,539 | $ | 72,415 | 24 | %
+Software license and support | 5,114 | 3,949 | 30 | % | 17,723 | 15,458 | 15 | %
+Professional services and other | 588 | 529 | 11 | % | 2,452 | 2,060 | 19 | %
+Total fraud and identity solutions revenue | $ | 29,513 | $ | 24,710 | 19 | % | $ | 109,714 | $ | 89,933 | 22 | %
+Check Verification Solutions
+SaaS | $ | 1,317 | $ | 1,095 | 20 | % | $ | 5,198 | $ | 4,595 | 13 | %
+Software license and support | 16,445 | 18,627 | (12) | % | 84,372 | 84,081 | — | %
+Professional services and other | 244 | 347 | (30) | % | 1,358 | 1,082 | 26 | %
+Total check verification solutions revenue | $ | 18,006 | $ | 20,069 | (10) | % | $ | 90,928 | $ | 89,758 | 1 | %
+Consolidated Revenue
+SaaS | $ | 25,128 | $ | 21,327 | 18 | % | $ | 94,737 | $ | 77,010 | 23 | %
+Software license and support | 21,559 | 22,576 | (5) | % | 102,095 | 99,539 | 3 | %
+Professional services and other | 832 | 876 | (5) | % | 3,810 | 3,142 | 21 | %
+Consolidated revenue | $ | 47,519 | $ | 44,779 | 6 | % | $ | 200,642 | $ | 179,691 | 12 | %
+MITEK SYSTEMS, INC.
+GAAP NET INCOME TO ADJUSTED EBITDA RECONCILIATION
+(Unaudited)
+(amounts in thousands)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+GAAP net income (loss) | $ | 3,935 | $ | 1,860 | $ | 24,610 | $ | 8,796
+Add:
+Income tax (benefit) provision | 544 | 1,445 | 8,173 | 2,813
+Other (income) expense, net | (808) | (1,120) | (3,292) | (4,598)
+Interest expense | 725 | 2,505 | 5,438 | 9,779
+GAAP operating income (loss) | $ | 4,396 | $ | 4,690 | $ | 34,929 | $ | 16,790
+Non-GAAP Adjustments
+Depreciation and amortization expense | $ | 626 | $ | 144 | $ | 1,911 | $ | 1,315
+Amortization of acquired intangible assets | 3,298 | 3,326 | 13,211 | 14,143
+Litigation and other legal costs | 22 | 28 | 430 | 485
+Executive and other transition costs | 76 | 285 | 496 | 806
+Stock-based compensation expense | 4,847 | 3,571 | 17,429 | 16,810
+Non-recurring audit fees | — | 806 | 719 | 2,743
+Restructuring costs(1) | — | 3 | 515 | 840
+Adjusted EBITDA | $ | 13,265 | $ | 12,853 | $ | 69,640 | $ | 53,932
+Total revenue | $ | 47,519 | $ | 44,779 | $ | 200,642 | $ | 179,691
+Adjusted EBITDA margin | 27.9 | % | 28.7 | % | 34.7 | % | 30.0 | %
+(1)Restructuring costs consist of employee severance obligations and other related costs. Restructuring costs were $0.5 million in the twelve months ended September 30, 2026 and were related to a restructuring that occurred in the first quarter of fiscal 2026. Restructuring costs were $0.8 million in the twelve months ended September 30, 2025 and were related to a restructuring that occurred in the first quarter of fiscal 2025.
+MITEK SYSTEMS, INC.
+NON-GAAP NET INCOME RECONCILIATION
+(Unaudited)
+(amounts in thousands except per share data)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Net income (loss) | $ | 3,935 | $ | 1,860 | $ | 24,610 | $ | 8,796
+Non-GAAP adjustments:
+Amortization of acquired intangible assets | 3,298 | 3,326 | 13,211 | 14,143
+Litigation and other legal costs | 22 | 28 | 430 | 485
+Executive and other transition costs | 76 | 285 | 496 | 806
+Stock-based compensation expense | 4,847 | 3,571 | 17,429 | 16,810
+Non-recurring audit fees | — | 806 | 719 | 2,743
+Restructuring costs(1) | — | 3 | 515 | 840
+Amortization of debt discount and issuance costs | — | 2,212 | 3,034 | 9,008
+Income tax effect of pre-tax adjustments | (1,758) | (3,201) | (8,892) | (10,864)
+Cash tax difference(2) | (886) | 2,250 | 5,649 | 1,929
+Non-GAAP net income | $ | 9,534 | $ | 11,140 | $ | 57,201 | $ | 44,696
+Non-GAAP net income per share—basic | $ | 0.21 | $ | 0.24 | $ | 1.26 | $ | 0.98
+Non-GAAP net income per share—diluted | $ | 0.19 | $ | 0.24 | $ | 1.16 | $ | 0.95
+Shares used in calculating non-GAAP net income per share—basic | 45,298 | 45,960 | 45,308 | 45,716
+Shares used in calculating non-GAAP net income per share—diluted | 49,391 | 47,323 | 49,205 | 46,926
+(1)Restructuring costs consist of employee severance obligations and other related costs. Restructuring costs were $0.5 million in the twelve months ended September 30, 2026 and were related to a restructuring that occurred in the first quarter of fiscal 2026. Restructuring costs were $0.8 million in the twelve months ended September 30, 2025 and were related to a restructuring that occurred in the first quarter of fiscal 2025.
+(2)The Company’s non-GAAP net income is calculated using a cash tax rate of 17% in fiscal 2026 and 21% in fiscal 2025. The estimated cash tax rate is the estimated annual tax payable on the Company’s tax returns as a percentage of estimated annual non-GAAP pre-tax net income. The Company uses an estimated cash tax rate to adjust for the historical variation in the effective book tax rate associated with the reversal of valuation allowances, and the utilization of research and development tax credits which currently have an overall effect of reducing taxes payable. The Company believes that the cash tax rate provides a more transparent view of the Company’s operating results. The Company’s effective tax rate used for the purposes of calculating GAAP net income for the three months ended September 30, 2026 and 2025 was 12% and 44%, respectively. The Company’s effective tax rate used for the purposes of calculating GAAP net income for the twelve months ended September 30, 2026 and 2025 was 25% and 24%, respectively.
+MITEK SYSTEMS, INC.
+NON-GAAP FREE CASH FLOW RECONCILIATION
+(Unaudited)
+(amounts in thousands)
+Three months ended | Twelve months ended September 30, 2026
+December 31, 2025 | March 31, 2026 | June 30, 2026 | September 30, 2026
+Net cash provided by (used in) operating activities | $ | 8,018 | $ | (945) | $ | 27,156 | $ | 27,377 | $ | 61,606
+Less:
+Purchases of property and equipment, net | (1,426) | (1,552) | (1,840) | (2,759) | (7,577)
+Free Cash Flow | $ | 6,592 | $ | (2,497) | $ | 25,316 | $ | 24,618 | $ | 54,029
+Three months ended | Twelve months ended September 30, 2025
+December 31, 2024 | March 31, 2025 | June 30, 2025 | September 30, 2025
+Net cash provided by (used in) operating activities | $ | 565 | $ | 13,743 | $ | 21,571 | $ | 19,461 | $ | 55,340
+Less:
+Purchases of property and equipment, net | (335) | (232) | (329) | (259) | (1,155)
+Free Cash Flow | $ | 230 | $ | 13,511 | $ | 21,242 | $ | 19,202 | $ | 54,185
+MITEK SYSTEMS, INC.
+STOCK-BASED COMPENSATION EXPENSE
+(amounts in thousands)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Cost of revenue | $ | 324 | $ | 143 | $ | 1,314 | $ | 647
+Selling and marketing | 953 | 939 | 3,120 | 3,898
+Research and development | 550 | 457 | 1,401 | 4,206
+General and administrative | 3,020 | 2,032 | 11,594 | 8,059
+Total stock-based compensation expense | $ | 4,847 | $ | 3,571 | $ | 17,429 | $ | 16,810
+MITEK SYSTEMS, INC.
+NON-GAAP GROSS PROFIT RECONCILIATION
+(Unaudited)
+(amounts in thousands)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Software license
+Software license revenue | $ | 15,089 | $ | 15,894 | $ | 75,654 | $ | 74,086
+Cost of revenue (exclusive of depreciation and amortization expense) | (31) | (82) | (157) | (218)
+Depreciation and amortization expense | (147) | (190) | (676) | (887)
+Amortization of acquired completed technology assets | (501) | (501) | (2,004) | (3,106)
+GAAP gross profit for software license | 14,410 | 15,121 | 72,817 | 69,875
+Depreciation and amortization expense | 147 | 190 | 676 | 887
+Amortization of acquired completed technology assets | 501 | 501 | 2,004 | 3,106
+Non-GAAP gross profit for software license | $ | 15,058 | $ | 15,812 | $ | 75,497 | $ | 73,868
+GAAP gross margin for software license | 95.5 | % | 95.1 | % | 96.3 | % | 94.3 | %
+Non-GAAP gross margin for software license | 99.8 | % | 99.5 | % | 99.8 | % | 99.7 | %
+SaaS, maintenance, and other
+SaaS, maintenance, and other revenue | $ | 32,430 | $ | 28,885 | $ | 124,988 | $ | 105,605
+Cost of revenue (exclusive of depreciation and amortization expense) | (8,127) | (7,208) | (33,145) | (26,569)
+Depreciation and amortization expense | (387) | (3) | (831) | (12)
+Amortization of acquired completed technology assets | (2,232) | (2,239) | (8,906) | (8,675)
+GAAP gross profit for SaaS, maintenance, and other | 21,684 | 19,435 | 82,106 | 70,349
+Depreciation and amortization expense | 387 | 3 | 831 | 12
+Amortization of acquired completed technology assets | 2,232 | 2,239 | 8,906 | 8,675
+Stock-based compensation expense | 324 | 143 | 1,314 | 647
+Non-GAAP gross profit for SaaS, maintenance, and other | $ | 24,627 | $ | 21,820 | $ | 93,157 | $ | 79,683
+GAAP gross margin for SaaS, maintenance, and other | 66.9 | % | 67.3 | % | 65.7 | % | 66.6 | %
+Non-GAAP gross margin for SaaS, maintenance, and other | 75.9 | % | 75.5 | % | 74.5 | % | 75.5 | %
+Consolidated results
+Total revenue | $ | 47,519 | $ | 44,779 | $ | 200,642 | $ | 179,691
+Cost of revenue (exclusive of depreciation and amortization expense) | (8,158) | (7,290) | (33,302) | (26,787)
+Depreciation and amortization expense | (534) | (193) | (1,507) | (899)
+Amortization of acquired completed technology assets | (2,733) | (2,740) | (10,910) | (11,781)
+GAAP gross profit | 36,094 | 34,556 | 154,923 | 140,224
+Depreciation and amortization expense | 534 | 193 | 1,507 | 899
+Amortization of acquired completed technology assets | 2,733 | 2,740 | 10,910 | 11,781
+Stock-based compensation expense | 324 | 143 | 1,314 | 647
+Non-GAAP gross profit | $ | 39,685 | $ | 37,632 | $ | 168,654 | $ | 153,551
+GAAP gross profit margin | 76.0 | % | 77.2 | % | 77.2 | % | 78.0 | %
+Non-GAAP gross profit margin | 83.5 | % | 84.0 | % | 84.1 | % | 85.5 | %
+MITEK SYSTEMS, INC.
+NON-GAAP OPERATING EXPENSE RECONCILIATION
+(Unaudited)
+(amounts in thousands)
+Three Months Ended September 30, | Twelve Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Selling and marketing | $ | 9,439 | $ | 10,154 | $ | 37,214 | $ | 41,516
+Non-GAAP adjustments:
+Stock-based compensation expense | 953 | 939 | 3,120 | 3,898
+Executive and other transition costs | — | — | 170 | —
+Non-GAAP selling and marketing | $ | 8,486 | $ | 9,215 | $ | 33,924 | $ | 37,618
+Research and development | $ | 9,072 | $ | 8,235 | $ | 32,071 | $ | 35,284
+Non-GAAP adjustments:
+Stock-based compensation expense | 550 | 457 | 1,401 | 4,206
+Executive and other transition costs | — | 98 | — | 98
+Non-GAAP research and development | $ | 8,522 | $ | 7,680 | $ | 30,670 | $ | 30,980
+General and administrative | $ | 13,156 | $ | 11,082 | $ | 49,400 | $ | 44,332
+Non-GAAP adjustments:
+Stock-based compensation expense | 3,020 | 2,032 | 11,594 | 8,059
+Litigation and other legal costs | 22 | 28 | 430 | 485
+Executive and other transition costs | 76 | 187 | 326 | 708
+Non-recurring audit fees | — | 806 | 719 | 2,743
+Non-GAAP general and administrative | $ | 10,038 | $ | 8,029 | $ | 36,331 | $ | 32,337
+Total Non-GAAP operating expense | $ | 27,046 | $ | 24,924 | $ | 100,925 | $ | 100,935
+MITEK SYSTEMS, INC.
+NON-GAAP NET INCOME RECONCILIATION, RECAST TO NORMALIZED TAX RATE
+(Unaudited)
+(amounts in thousands except per share data)
+Three months ended | Twelve months ended September 30, 2026
+December 31, 2025 | March 31, 2026 | June 30, 2026 | September 30, 2026
+Net income | $ | 2,772 | $ | 9,536 | $ | 8,367 | $ | 3,935 | $ | 24,610
+Non-GAAP adjustments:
+Amortization of acquired intangible assets | 3,286 | 3,323 | 3,304 | 3,298 | 13,211
+Litigation and other legal costs | 23 | 5 | 380 | 22 | 430
+Executive and other transition costs | 262 | — | 158 | 76 | 496
+Stock-based compensation expense | 2,691 | 5,001 | 4,890 | 4,847 | 17,429
+Non-recurring audit fees | 719 | — | — | — | 719
+Restructuring costs | 515 | — | — | — | 515
+Amortization of debt discount and issuance costs | 2,249 | 785 | — | — | 3,034
+Total pre-tax non-GAAP adjustments | 9,745 | 9,114 | 8,732 | 8,243 | 35,834
+Income tax provision | 1,626 | 3,200 | 2,803 | 544 | 8,173
+Non-GAAP income before income taxes | 14,143 | 21,850 | 19,902 | 12,722 | 68,617
+Non-GAAP income tax at normalized rate of 25%(1) | (3,536) | (5,463) | (4,976) | (3,181) | (17,154)
+Non-GAAP net income | $ | 10,607 | $ | 16,387 | $ | 14,926 | $ | 9,541 | $ | 51,463
+Non-GAAP net income per share—diluted(2) | $ | 0.22 | $ | 0.34 | $ | 0.31 | $ | 0.19 | $ | 1.05
+Shares used in calculating non-GAAP net income per share—diluted | 47,162 | 48,535 | 48,709 | 49,391 | 49,205
+Memo: as previously reported(3)
+Non-GAAP net income | $ | 12,434 | $ | 18,477 | $ | 16,756 | $ | 9,534 | $ | 57,201
+Non-GAAP net income per share, diluted | $ | 0.26 | $ | 0.38 | $ | 0.34 | $ | 0.19 | $ | 1.16
+Implied non-GAAP tax rate | 12.1 | % | 15.4 | % | 15.8 | % | 25.1 | % | 16.6 | %
+(1) Beginning in fiscal 2027, the Company calculates non-GAAP net income using a normalized non-GAAP tax rate of 25%, applied to non-GAAP income before income taxes. This replaces the income tax effect of pre-tax adjustments and the cash tax difference used in prior periods. The cash tax difference was based on an estimated cash tax rate used to adjust for the reversal of valuation allowances and the utilization of research and development tax credits. The Company believes a normalized rate provides a consistent basis for comparing non-GAAP results across periods. The fiscal 2026 periods above have been recast to the new methodology for comparability. GAAP results, revenue, adjusted EBITDA and cash taxes paid are not affected.
+(2) Quarterly per share amounts may not sum to the full-year amount because each period uses its own diluted share count.
+(3) Amounts previously reported for fiscal 2026 used the cash tax difference methodology described in the Company's earnings releases for the first three quarters of fiscal 2026.
