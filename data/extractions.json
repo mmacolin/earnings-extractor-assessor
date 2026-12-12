@@ -2791,5 +2791,117 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/mitk-20260930xexx991xq426e.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/807863/000080786326000048/0000807863-26-000048-index.htm",
     "saved_at": "2026-12-12T06:08:54+08:00"
+  },
+  {
+    "cik": "1490349",
+    "company": "PhenixFIN Corp",
+    "accession": "0001213900-26-128649",
+    "release_date": "2026-12-11",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO says the portfolio performed well in fiscal 2026, with NAV per share growing to $86.04.",
+        "quote": "In fiscal year 2026, the portfolio performed well, with continued growth in NAV per share to $86.04."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "Total investment income for the fourth quarter was $6.0 million.",
+        "quote": "Fourth quarter total investment income of $6.0 million"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO credits platform companies, strong credit performance and accretive share repurchases for the result.",
+        "quote": "Performance was supported by solid contributions from our platform companies, strong credit performance, and accretive share repurchases."
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The board raised the share repurchase programme from $35 million to $45 million in December.",
+        "quote": "The Board of Directors, in December, approved an increase to the share repurchase program from $35 million to $45 million"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the portfolio performed well, with NAV growth, strong credit performance and accretive buybacks, and names no headwind."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1490349-0001213900-26-128649.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/ea031500701ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/0001213900-26-128649-index.htm",
+    "saved_at": "2026-12-13T06:08:48+08:00"
+  },
+  {
+    "cik": "69891",
+    "company": "NATIONAL BEVERAGE CORP",
+    "accession": "0001437749-26-039529",
+    "release_date": "2026-12-11",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 310.879,
+        "unit": "USD millions",
+        "quote": "Net Sales | $ | 310,879"
+      },
+      "operating_income": null,
+      "net_income": {
+        "value": 33.585,
+        "unit": "USD millions",
+        "quote": "Net Income | $ | 33,585"
+      },
+      "diluted_eps": {
+        "value": 0.36,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | .36"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Net sales rose 8% to $311 million, helped by volume growth in Power+ brands and carbonated soft drinks and higher selling prices.",
+        "quote": "Our second quarter net sales benefited from volume growth in both Power+ brands and branded carbonated soft drinks, complemented by continued increases in average selling prices"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Higher packaging costs, mainly aluminium, cut gross margin by more than 760 basis points.",
+        "quote": "Higher packaging costs, primarily aluminum, negatively impacted gross margin by more than 760 basis points."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "Higher fuel and freight costs raised inbound and outbound shipping expenses.",
+        "quote": "Elevated fuel and freight costs further increased both inbound and outbound shipping expenses."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "Lower aluminium futures prices and selling price adjustments provide a framework for better margins in the coming quarters.",
+        "quote": "Recent aluminum futures price declines, coupled with ongoing selling price adjustments, provide a framework for improved margins in the coming quarters."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The spokesperson is encouraged by sales growth but says packaging, aluminium, fuel and freight costs hurt gross margin."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/69891-0001437749-26-039529.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
+    "saved_at": "2026-12-13T06:08:48+08:00"
   }
 ]
