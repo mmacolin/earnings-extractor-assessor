@@ -2903,5 +2903,140 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/ex_1057171.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/69891/000143774926039529/0001437749-26-039529-index.htm",
     "saved_at": "2026-12-13T06:08:48+08:00"
+  },
+  {
+    "cik": "1525769",
+    "company": "Dave & Buster's Entertainment, Inc.",
+    "accession": "0001525769-26-000052",
+    "release_date": "2026-12-14",
+    "period_end": "2026-11-03",
+    "period_label": "quarter ended 3 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 449.4,
+        "unit": "USD millions",
+        "quote": "Total revenues | 449.4"
+      },
+      "operating_income": {
+        "value": -41.3,
+        "unit": "USD millions",
+        "quote": "Operating income (loss) | (41.3)"
+      },
+      "net_income": {
+        "value": -57.3,
+        "unit": "USD millions",
+        "quote": "Net loss | $ | (57.3)"
+      },
+      "diluted_eps": {
+        "value": -1.64,
+        "unit": "USD per share",
+        "quote": "Diluted | $ | (1.64)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Revenue rose 0.4% from the third quarter of fiscal 2025.",
+        "quote": "Revenue of $449.4 million increased 0.4% from the third quarter of fiscal 2025."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says same-store sales fell 2.9%, or 2.0% adjusted for the Halloween calendar shift, a second quarter of sequential improvement.",
+        "quote": "Our same-store sales declined 2.9%, or 2.0% when adjusted for the significant negative impact of the Halloween calendar shift, which would be our second quarter in a row of sequential improvement in same-store sales performance."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The CEO says the company identified and executed about $45 million in cost savings, three times the prior quarter's total.",
+        "quote": "We have also continued to remain laser focused on our expense base, identifying and executing approximately $45 million in cost savings, tripling our prior quarter's total."
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The net loss widened to $57.3 million from $42.5 million a year earlier.",
+        "quote": "Net loss totaled $57.3 million, or a $1.64 net loss per diluted share, compared to net loss of $42.5 million, or $1.23 net loss per diluted share in the third quarter of fiscal 2025."
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says he is encouraged by progress, sees enormous opportunity ahead and has high conviction in the strategy, while noting that same-store sales declined."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1525769-0001525769-26-000052.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000052/play-2026q3er8kxexx991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000052/0001525769-26-000052-index.htm",
+    "saved_at": "2026-12-16T06:08:56+08:00"
+  },
+  {
+    "cik": "1357971",
+    "company": "Energy Services of America CORP",
+    "accession": "0001104659-26-136967",
+    "release_date": "2026-12-14",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 124.096377,
+        "unit": "USD millions",
+        "quote": "Revenue | $ | 124,096,377"
+      },
+      "operating_income": {
+        "value": 3.701091,
+        "unit": "USD millions",
+        "quote": "Income from operations | 3,701,091"
+      },
+      "net_income": {
+        "value": 1.840823,
+        "unit": "USD millions",
+        "quote": "Net income | $ | 1,840,823"
+      },
+      "diluted_eps": {
+        "value": 0.1,
+        "unit": "USD per share",
+        "quote": "Earnings per share-diluted | $ | 0.10"
+      }
+    },
+    "guidance": {
+      "text": "The company gives no figures but says it is optimistic about the outlook for the business in fiscal 2027.",
+      "quote": "We are optimistic about the outlook for the business in Fiscal 2027."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fourth-quarter revenue fell 4.6% to $124.1 million from $130.1 million a year earlier.",
+        "quote": "Total revenues for the fourth quarter of fiscal 2026 were $124.1 million, compared to $130.1 million in the fourth quarter of fiscal 2025, a decrease of $6.0 million, or 4.6%."
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "Fourth-quarter gross margin fell to 10.2% of revenue from 12.6% a year earlier.",
+        "quote": "Gross margin was 10.2% of revenue, compared with 12.6% in the fourth quarter of fiscal 2025."
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The President says fiscal 2026 brought double-digit revenue growth and significantly improved net income and Adjusted EBITDA.",
+        "quote": "Fiscal 2026 was a year of progress for the Company highlighted by double-digit revenue growth and significantly improved net income and Adjusted EBITDA"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The President expects increased activity in Gas Transmission over the coming year and will stay opportunistic on acquisitions.",
+        "quote": "we expect to see increased activity in Gas Transmission over the coming year and will continue to remain opportunistic regarding acquisitions"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The President calls fiscal 2026 a year of progress and says the company is optimistic about fiscal 2027."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1357971-0001104659-26-136967.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/0001104659-26-136967-index.htm",
+    "saved_at": "2026-12-16T06:08:56+08:00"
   }
 ]
