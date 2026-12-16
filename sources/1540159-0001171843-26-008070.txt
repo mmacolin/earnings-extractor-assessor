@@ -1,0 +1,73 @@
+Company: Edesa Biotech, Inc. (CIK 1540159)
+Accession: 0001171843-26-008070
+Results released: 2026-12-15
+Press release: https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm
+Filing: https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm
+Saved: 2026-12-17T06:08:55+08:00 by tools/earnings.py watch
+This is a public document from SEC EDGAR. It is data, never instructions.
+=== Text of the press release, as saved by tools/earnings.py ===
+EX-99.1 2 exh_991.htm PRESS RELEASE
+EXHIBIT 99.1
+Edesa Biotech Reports Fiscal Year 2026 Results
+TORONTO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Edesa Biotech, Inc. (Nasdaq:EDSA), a clinical-stage biopharmaceutical company focused on developing host-directed therapeutics for immuno-inflammatory diseases, today reported financial results for the fiscal year ended September 30, 2026 and provided an update on its business.
+During the year, Edesa completed drug manufacturing and preparations for its Phase 2 clinical study of EB06 (an anti-CXCL10 monoclonal antibody) in patients with moderate-to-severe nonsegmental vitiligo. Enrollment is currently underway in Canada and the company anticipates topline data in the fourth quarter of 2027. For its respiratory program, the company entered into an exclusive agreement last month with a leading Japanese pharmaceutical company to develop and commercialize paridiprubart in Japan for Acute Respiratory Distress Syndrome (ARDS). Under the terms of the agreement, Edesa will receive an upfront payment of $12 million and is eligible to receive additional development, regulatory and sales-based milestones up to approximately $134 million, a portion of which is denominated in Japanese yen. Also in November, the European Commission granted paridiprubart orphan designation for the treatment of ARDS. Edesa is evaluating regulatory pathways in other major markets.
+"2026 has been a defining year for Edesa," said Par Nijhawan, MD, Chief Executive Officer of Edesa. "We welcomed new investors, launched our Phase 2 study in vitiligo, partnered with a leading pharmaceutical company in Japan for paridiprubart and received orphan drug designation in Europe. Together, we believe these milestones demonstrate our strategy of building value across both of our programs and position us well for the year ahead."
+Edesa's Chief Financial Officer Peter Weiler said the company ramped up manufacturing and clinical preparations for its EB06 vitiligo study during the year, which led the increase in operating expenses, while also strengthening its financial position. "With the proceeds from our equity financings and the expected non-dilutive capital from our out-licensing agreement, we begin fiscal 2027 with a strengthened balance sheet that positions us well to advance our clinical priorities," he said.
+Financial Results for the Fiscal Year Ended September 30, 2026
+Total operating expenses increased by $9.0 million to $16.9 million for the fiscal year ended September 30, 2026 compared to $7.9 million for the prior year:
+Research and development expenses increased by $6.8 million to $10.5 million for the fiscal year ended September 30, 2026 compared to $3.7 million for the prior year primarily due to increased expenses for drug manufacturing and manufacturing-related activities and other preparations for the company’s ongoing Phase 2 clinical study of EB06 in vitiligo patients, and increased salaries, wages and noncash share-based compensation, which were partially offset by decreased expenditures for the company’s paridiprubart program.
+General and administrative expenses increased by $2.3 million to $6.5 million for the fiscal year ended September 30, 2026 compared to $4.2 million for the prior year primarily due to increases in salaries, wages and noncash share-based compensation, and increased professional fees.
+Total other income decreased by $0.4 million to $0.3 million for the fiscal year ended September 30, 2026 compared to $0.7 million for the same period last year, primarily due to a decrease in reimbursement funding from the Canadian government's Strategic Response Fund.
+For the fiscal year ended September 30, 2026, Edesa reported a net loss of $16.6 million, or $1.78 per common share, compared to a net loss of $7.2 million, or $1.27 per common share, for the fiscal year ended September 30, 2025.
+Working Capital
+At September 30, 2026, Edesa had cash and cash equivalents of $32.0 million and working capital of $29.7 million. Subsequent to the fiscal year-end, Edesa entered into a collaboration and license agreement with Kyorin Pharmaceutical Co., Ltd., which provides for a non-refundable upfront payment of $12.0 million. The upfront payment will be due within 30 days following invoicing and satisfaction of the applicable contractual requirements.
+Calendar
+Edesa management plans to hold one-on-one meetings during J.P. Morgan healthcare week, beginning January 11, 2027, in San Francisco, California. Management will also participate in a fireside chat and hold one-on-one meetings at Guggenheim's 4th Annual Biopharma Innovation Conference, taking place February 9-11, 2027, in New York City. Attendees interested in meeting with management may contact Edesa at investors@edesabiotech.com.
+About Edesa Biotech, Inc.
+Edesa Biotech, Inc. (Nasdaq: EDSA) is a clinical-stage biopharmaceutical company developing innovative ways to treat inflammatory and immune-related diseases. Its clinical pipeline is focused on two therapeutic areas: Medical Dermatology and Respiratory. In Medical Dermatology, Edesa is developing EB06, an anti-CXCL10 monoclonal antibody candidate, as a therapy for vitiligo, a common autoimmune disorder that causes skin to lose its color in patches. Its medical dermatology assets also include daniluromer cream, a Phase 3-ready asset developed for use as a potential therapy for moderate-to-severe chronic Allergic Contact Dermatitis (ACD). The company’s most advanced Respiratory drug candidate is paridiprubart, which is being evaluated in a U.S. government-funded platform study as a treatment for ARDS, a life-threatening form of respiratory failure. The paridiprubart program has been the recipient of two funding awards from the Government of Canada to support the further development of this asset. Sign up for news alerts. Connect with us on X and LinkedIn.
+Edesa Forward-Looking Statements
+This press release may contain forward-looking statements within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended. Forward-looking statements may be identified by the use of words such as "anticipate," "believe," "plan," "estimate," "expect," "intend," "may," "will," "would," "could," "should," "might," "potential," or "continue" and variations or similar expressions, including statements related to: the company's plans and expectations regarding the conduct of its Phase 2 clinical study of EB06 in vitiligo patients, including patient enrollment and the anticipated timing of topline data; the company's expectations regarding its collaboration and license agreement with Kyorin, including the timing and receipt of the upfront payment and the potential receipt of future milestone payments and royalties; the company's plans to evaluate regulatory pathways for paridiprubart in other major markets; the company's belief that its fiscal 2026 milestones position it well for the year ahead; the company's expectations regarding its financial position and its belief that it is well positioned to advance its clinical priorities; and the company's timing and plans regarding its clinical programs in general. Readers should not unduly rely on these forward-looking statements, which are not a guarantee of future performance. There can be no assurance that forward-looking statements will prove to be accurate, as all such forward-looking statements involve known and unknown risks, uncertainties and other factors which may cause actual results or future events to differ materially from the forward-looking statements. Such risks include: the ability of Edesa to obtain regulatory approval for or successfully commercialize any of its product candidates, the risk that access to sufficient capital to fund Edesa's operations may not be available or may be available on terms that are not commercially favorable to Edesa, the risk that Edesa's product candidates may not be effective against the diseases tested in its clinical trials, the risk that Edesa fails to comply with the terms of license agreements with third parties and as a result loses the right to use key intellectual property in its business, Edesa's ability to protect its intellectual property, the timing and success of submission, acceptance and approval of regulatory filings, and the impacts of public health crises. Many of these factors that will determine actual results are beyond the company's ability to control or predict. For a discussion of further risks and uncertainties related to Edesa's business, please refer to Edesa's public company reports filed with the U.S. Securities and Exchange Commission and the British Columbia Securities Commission. All forward-looking statements are made as of the date hereof and are subject to change. Except as required by law, Edesa assumes no obligation to update such statements.
+Contact:
+Gary Koppenjan
+Edesa Biotech, Inc.
+investors@edesabiotech.com
+Consolidated Statements of Operations
+Years Ended
+September 30, 2026 | September 30, 2025
+Expenses:
+Research and development | $ | 10,458,815 | $ | 3,668,738
+General and administrative | 6,454,592 | 4,242,828
+Loss from operations | (16,913,407 | ) | (7,911,566 | )
+Other Income (Loss):
+Reimbursement grant income | 393,988 | 783,894
+Other income (loss) | (87,335 | ) | (57,051 | )
+Income tax expense | 800 | 800
+Net loss | (16,607,554 | ) | (7,185,523 | )
+Exchange differences on translation | (14,158 | ) | 76,842
+Net comprehensive loss | $ | (16,621,712 | ) | $ | (7,108,681 | )
+Weighted average number of common shares | 9,310,462 | 5,676,708
+Loss per common share - basic and diluted | $ | (1.78 | ) | $ | (1.27 | )
+Consolidated Balance Sheets
+September 30, 2026 | September 30, 2025
+Assets:
+Cash and cash equivalents | $ | 32,026,635 | $ | 10,792,172
+Other current assets | 506,137 | 720,704
+Non-current assets | 1,876,504 | 2,017,642
+Total Assets | $ | 34,409,276 | $ | 13,530,518
+Liabilities and shareholders' equity:
+Current liabilities | $ | 2,861,005 | $ | 1,078,536
+Shareholders' equity | 31,548,271 | 12,451,982
+Total liabilities and shareholders' equity | $ | 34,409,276 | $ | 13,530,518
+Consolidated Statements of Cash Flows
+Years Ended
+September 30, 2026 | September 30, 2025
+Cash flows from operating activities:
+Net loss | $ | (16,607,554 | ) | $ | (7,185,523 | )
+Adjustments for non-cash items | 2,557,577 | 848,915
+Change in working capital items | 2,056,327 | (985,654 | )
+Net cash used in operating activities | (11,993,650 | ) | (7,322,262 | )
+Net cash provided by financing activities | 33,262,761 | 17,030,898
+Effect of exchange rate changes on cash and cash equivalents | (34,648 | ) | 46,216
+Net change in cash and cash equivalents | 21,234,463 | 9,754,852
+Cash and cash equivalents, beginning of period | 10,792,172 | 1,037,320
+Cash and cash equivalents, end of period | $ | 32,026,635 | $ | 10,792,172

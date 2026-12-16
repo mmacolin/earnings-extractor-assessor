@@ -3038,5 +3038,110 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/0001104659-26-136967-index.htm",
     "saved_at": "2026-12-16T06:08:56+08:00"
+  },
+  {
+    "cik": "1540159",
+    "company": "Edesa Biotech, Inc.",
+    "accession": "0001171843-26-008070",
+    "release_date": "2026-12-15",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO calls 2026 a defining year, citing new investors, the vitiligo Phase 2 launch, a Japanese partnership and European orphan designation.",
+        "quote": "2026 has been a defining year for Edesa,"
+      },
+      {
+        "id": "M2",
+        "topic": "costs",
+        "claim": "The CFO says the ramp-up of manufacturing and clinical preparations for the EB06 vitiligo study led the rise in operating expenses.",
+        "quote": "Edesa's Chief Financial Officer Peter Weiler said the company ramped up manufacturing and clinical preparations for its EB06 vitiligo study during the year, which led the increase in operating expenses, while also strengthening its financial position."
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The CFO says equity financings and expected licensing capital mean fiscal 2027 starts with a stronger balance sheet.",
+        "quote": "With the proceeds from our equity financings and the expected non-dilutive capital from our out-licensing agreement, we begin fiscal 2027 with a strengthened balance sheet that positions us well to advance our clinical priorities,"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO calls 2026 a defining year and the CFO says the company begins fiscal 2027 with a strengthened balance sheet."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1540159-0001171843-26-008070.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
+    "saved_at": "2026-12-17T06:08:55+08:00"
+  },
+  {
+    "cik": "1482541",
+    "company": "BNB Standard Corp",
+    "accession": "0001482541-26-000098",
+    "release_date": "2026-12-15",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": {
+        "value": 22.1,
+        "unit": "USD millions",
+        "quote": "Reports second quarter fiscal 2027 net income of $22.1 million, or $0.42 per diluted share"
+      },
+      "diluted_eps": {
+        "value": 0.42,
+        "unit": "USD per share",
+        "quote": "Reports second quarter fiscal 2027 net income of $22.1 million, or $0.42 per diluted share"
+      }
+    },
+    "guidance": {
+      "text": "The company says its near-term priorities are starting staking operations, operational and strategic execution, and resolving the pending AMA litigation.",
+      "quote": "the Company’s near-term priorities are focused on commencing staking operations, driving operational and strategic execution and resolving the pending AMA litigation"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "profit",
+        "claim": "The company says quarterly net income was driven mainly by an unrealised gain on digital assets, partly offset by a warrant liability loss.",
+        "quote": "Results were driven primarily by a $60.5 million unrealized gain on digital assets, of which $60.2 million related to BNB, partially offset by a $31.7 million non-cash loss on the change in fair value of warrant liabilities."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The company says Retail and Industry segment revenue fell 2.0% to $7.0 million, mainly on lower climate control systems revenue.",
+        "quote": "Revenue from the Retail and Industry segment was $7.0 million, compared to $7.1 million in the prior-year quarter, a decrease of 2.0% driven primarily by lower revenue from the industrial climate control systems business"
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The company says the BNB price fell 36.0% after quarter end, which would cut the value of its holdings to about $231.8 million.",
+        "quote": "On December 12, 2026, the price of BNB was $449.62 at midnight UTC, a decrease of 36.0% from $703.06 at October 31, 2026."
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company intends to remain the largest corporate BNB treasury and may add to its holdings when capital allows.",
+        "quote": "The Company intends to continue holding its position as the world’s largest corporate BNB treasury and, when capital allows, may add to its BNB holdings."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The release reports quarterly net income and commitment to its strategy, but also a 36.0% fall in the BNB price since quarter end."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1482541-0001482541-26-000098.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
+    "saved_at": "2026-12-17T06:08:55+08:00"
   }
 ]
