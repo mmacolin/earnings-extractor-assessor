@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-15T23:41:19+08:00",
+  "fetched_at": "2026-12-16T17:29:30+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
-    "start": "2026-12-14",
-    "end": "2026-12-15",
+    "start": "2026-12-15",
+    "end": "2026-12-16",
     "first_run": false,
     "note": null
   },
@@ -14,123 +14,123 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-14&enddt=2026-12-15",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-15&enddt=2026-12-16",
       "ok": true,
-      "detail": "HTTP 200, 15 KB in 177 ms"
+      "detail": "HTTP 200, 7 KB in 39 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 185 ms"
+      "detail": "HTTP 200, 148 KB in 25 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 175 ms"
+      "detail": "HTTP 200, 156 KB in 20 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 167 ms"
+      "detail": "HTTP 200, 153 KB in 48 ms"
     },
     {
-      "name": "Dave & Buster's Entertainment, Inc. filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000052/index.json",
+      "name": "Edesa Biotech, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 87 ms"
+      "detail": "HTTP 200, 1 KB in 165 ms"
     },
     {
-      "name": "Dave & Buster's Entertainment, Inc. filing index page",
-      "url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000052/0001525769-26-000052-index.htm",
+      "name": "Edesa Biotech, Inc. filing index page",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 89 ms"
+      "detail": "HTTP 200, 10 KB in 81 ms"
     },
     {
-      "name": "Dave & Buster's Entertainment, Inc. press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000052/play-2026q3er8kxexx991.htm",
+      "name": "Edesa Biotech, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm",
       "ok": true,
-      "detail": "HTTP 200, 302 KB in 74 ms"
+      "detail": "HTTP 200, 43 KB in 85 ms"
     },
     {
-      "name": "Energy Services of America CORP filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/index.json",
+      "name": "BNB Standard Corp filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 213 ms"
+      "detail": "HTTP 200, 2 KB in 248 ms"
     },
     {
-      "name": "Energy Services of America CORP press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926136967/tm2631863d1_ex99-1.htm",
+      "name": "BNB Standard Corp press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
       "ok": true,
-      "detail": "HTTP 200, 72 KB in 88 ms"
+      "detail": "HTTP 200, 18 KB in 52 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 264 ms"
+      "detail": "HTTP 200, 3,175 KB in 37 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 306 ms"
+      "detail": "HTTP 200, 4,447 KB in 20 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 259 ms"
+      "detail": "HTTP 200, 2,745 KB in 26 ms"
     },
     {
-      "name": "Dave & Buster's Entertainment, Inc. company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001525769.json",
+      "name": "Edesa Biotech, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001540159.json",
       "ok": true,
-      "detail": "HTTP 200, 2,543 KB in 295 ms"
+      "detail": "HTTP 200, 1,530 KB in 35 ms"
     },
     {
-      "name": "Energy Services of America CORP company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001357971.json",
+      "name": "BNB Standard Corp company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001482541.json",
       "ok": true,
-      "detail": "HTTP 200, 2,380 KB in 244 ms"
+      "detail": "HTTP 200, 2,072 KB in 189 ms"
     },
     {
       "name": "Keysight Technologies, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601046.json",
       "ok": true,
-      "detail": "HTTP 200, 3,434 KB in 288 ms"
+      "detail": "HTTP 200, 3,434 KB in 257 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 305 ms"
+      "detail": "HTTP 200, 5,121 KB in 26 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 180 ms"
+      "detail": "HTTP 200, 354 KB in 83 ms"
     },
     {
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 253 ms"
+      "detail": "HTTP 200, 2,531 KB in 28 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 602 ms"
+      "detail": "HTTP 200, 3,693 KB in 36 ms"
     },
     {
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 635 ms"
+      "detail": "HTTP 200, 4,233 KB in 31 ms"
     }
   ],
   "files": [
@@ -140,8 +140,8 @@
     "data.sec.gov_api_xbrl_companyfacts_CIK0000796343.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001357971.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0001525769.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001482541.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001540159.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001601046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001851484.json",
@@ -149,10 +149,10 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_1357971_000110465926136967_index.json",
-    "www.sec.gov_Archives_edgar_data_1357971_000110465926136967_tm2631863d1_ex99-1.htm",
-    "www.sec.gov_Archives_edgar_data_1525769_000152576926000052_0001525769-26-000052-index.htm",
-    "www.sec.gov_Archives_edgar_data_1525769_000152576926000052_index.json",
-    "www.sec.gov_Archives_edgar_data_1525769_000152576926000052_play-2026q3er8kxexx991.htm"
+    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_exhibit991-earningsrelea.htm",
+    "www.sec.gov_Archives_edgar_data_1482541_000148254126000098_index.json",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_0001171843-26-008070-index.htm",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_exh_991.htm",
+    "www.sec.gov_Archives_edgar_data_1540159_000117184326008070_index.json"
   ]
 }
