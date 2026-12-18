@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-17T09:54:45+08:00",
+  "fetched_at": "2026-12-18T08:30:02+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
     "start": "2026-12-16",
-    "end": "2026-12-16",
+    "end": "2026-12-17",
     "first_run": false,
     "note": null
   },
@@ -14,127 +14,127 @@
   "sources": [
     {
       "name": "Earnings radar, page 1",
-      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-16",
+      "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-17",
       "ok": true,
-      "detail": "HTTP 200, 10 KB in 181 ms"
+      "detail": "HTTP 200, 25 KB in 963 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 149 KB in 191 ms"
+      "detail": "HTTP 200, 148 KB in 197 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 201 ms"
+      "detail": "HTTP 200, 156 KB in 217 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 171 ms"
+      "detail": "HTTP 200, 153 KB in 180 ms"
     },
     {
-      "name": "LENNAR CORP /NEW/ filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/index.json",
+      "name": "NIKE, Inc. filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 71 ms"
+      "detail": "HTTP 200, 2 KB in 132 ms"
     },
     {
-      "name": "LENNAR CORP /NEW/ press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/920760/000162828026079770/ex991-20261130x8kq4.htm",
+      "name": "NIKE, Inc. press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/q2fy27exhibit991er.htm",
       "ok": true,
-      "detail": "HTTP 200, 377 KB in 103 ms"
+      "detail": "HTTP 200, 412 KB in 236 ms"
     },
     {
-      "name": "TORO CO filing index",
-      "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/index.json",
+      "name": "BLACKBERRY Ltd filing index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 93 ms"
+      "detail": "HTTP 200, 2 KB in 128 ms"
     },
     {
-      "name": "TORO CO press release",
-      "url": "https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/ttc12162026exhibit991.htm",
+      "name": "BLACKBERRY Ltd press release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm",
       "ok": true,
-      "detail": "HTTP 200, 444 KB in 89 ms"
+      "detail": "HTTP 200, 649 KB in 169 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 621 ms"
+      "detail": "HTTP 200, 3,175 KB in 269 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 299 ms"
+      "detail": "HTTP 200, 4,447 KB in 304 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 292 ms"
+      "detail": "HTTP 200, 2,745 KB in 321 ms"
     },
     {
-      "name": "LENNAR CORP /NEW/ company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000920760.json",
+      "name": "NIKE, Inc. company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320187.json",
       "ok": true,
-      "detail": "HTTP 200, 2,853 KB in 301 ms"
+      "detail": "HTTP 200, 2,979 KB in 280 ms"
     },
     {
-      "name": "TORO CO company facts",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000737758.json",
+      "name": "BLACKBERRY Ltd company facts",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001070235.json",
       "ok": true,
-      "detail": "HTTP 200, 3,682 KB in 349 ms"
+      "detail": "HTTP 200, 2,281 KB in 551 ms"
     },
     {
       "name": "Keysight Technologies, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001601046.json",
       "ok": true,
-      "detail": "HTTP 200, 3,434 KB in 319 ms"
+      "detail": "HTTP 200, 3,541 KB in 275 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,121 KB in 374 ms"
+      "detail": "HTTP 200, 5,218 KB in 286 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 287 ms"
+      "detail": "HTTP 200, 354 KB in 292 ms"
     },
     {
       "name": "Oil-Dri Corp of America company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000074046.json",
       "ok": true,
-      "detail": "HTTP 200, 2,531 KB in 442 ms"
+      "detail": "HTTP 200, 2,531 KB in 521 ms"
     },
     {
       "name": "Toll Brothers, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000794170.json",
       "ok": true,
-      "detail": "HTTP 200, 3,693 KB in 400 ms"
+      "detail": "HTTP 200, 3,693 KB in 345 ms"
     },
     {
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 284 ms"
+      "detail": "HTTP 200, 4,233 KB in 307 ms"
     }
   ],
   "files": [
     "data.sec.gov_api_xbrl_companyfacts_CIK0000074046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000315189.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000737758.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0000320187.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000794170.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0000796343.json",
-    "data.sec.gov_api_xbrl_companyfacts_CIK0000920760.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001018724.json",
+    "data.sec.gov_api_xbrl_companyfacts_CIK0001070235.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001326801.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001601046.json",
     "data.sec.gov_api_xbrl_companyfacts_CIK0001652044.json",
@@ -143,9 +143,9 @@
     "data.sec.gov_submissions_CIK0001326801.json",
     "data.sec.gov_submissions_CIK0001652044.json",
     "efts.sec.gov_search-index_from0.json",
-    "www.sec.gov_Archives_edgar_data_737758_000073775826000064_index.json",
-    "www.sec.gov_Archives_edgar_data_737758_000073775826000064_ttc12162026exhibit991.htm",
-    "www.sec.gov_Archives_edgar_data_920760_000162828026079770_ex991-20261130x8kq4.htm",
-    "www.sec.gov_Archives_edgar_data_920760_000162828026079770_index.json"
+    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_index.json",
+    "www.sec.gov_Archives_edgar_data_1070235_000107023526000164_q3fy27ex-991.htm",
+    "www.sec.gov_Archives_edgar_data_320187_000032018726000222_index.json",
+    "www.sec.gov_Archives_edgar_data_320187_000032018726000222_q2fy27exhibit991er.htm"
   ]
 }
