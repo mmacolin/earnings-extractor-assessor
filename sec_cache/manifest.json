@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T08:22:38+08:00",
+  "fetched_at": "2026-12-21T08:42:48+08:00",
   "fetched_by": "the GitHub fetch",
   "offline": false,
   "radar_window": {
@@ -16,97 +16,97 @@
       "name": "Earnings radar, page 1",
       "url": "https://efts.sec.gov/LATEST/search-index?q=%22Results%20of%20Operations%20and%20Financial%20Condition%22&forms=8-K&dateRange=custom&startdt=2026-12-16&enddt=2026-12-20",
       "ok": true,
-      "detail": "HTTP 200, 32 KB in 195 ms"
+      "detail": "HTTP 200, 32 KB in 250 ms"
     },
     {
       "name": "Alphabet filings list",
       "url": "https://data.sec.gov/submissions/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 148 KB in 26 ms"
+      "detail": "HTTP 200, 148 KB in 276 ms"
     },
     {
       "name": "Amazon filings list",
       "url": "https://data.sec.gov/submissions/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 156 KB in 19 ms"
+      "detail": "HTTP 200, 156 KB in 95 ms"
     },
     {
       "name": "Meta Platforms filings list",
       "url": "https://data.sec.gov/submissions/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 153 KB in 18 ms"
+      "detail": "HTTP 200, 153 KB in 132 ms"
     },
     {
       "name": "LiveOne, Inc. filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/index.json",
       "ok": true,
-      "detail": "HTTP 200, 1 KB in 106 ms"
+      "detail": "HTTP 200, 1 KB in 96 ms"
     },
     {
       "name": "LiveOne, Inc. press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/ea031590401ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 29 KB in 28 ms"
+      "detail": "HTTP 200, 29 KB in 139 ms"
     },
     {
       "name": "NEUROONE MEDICAL TECHNOLOGIES Corp filing index",
       "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/index.json",
       "ok": true,
-      "detail": "HTTP 200, 4 KB in 72 ms"
+      "detail": "HTTP 200, 4 KB in 51 ms"
     },
     {
       "name": "NEUROONE MEDICAL TECHNOLOGIES Corp press release",
       "url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026130282/ea031562301ex99-1.htm",
       "ok": true,
-      "detail": "HTTP 200, 86 KB in 40 ms"
+      "detail": "HTTP 200, 86 KB in 76 ms"
     },
     {
       "name": "Alphabet company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json",
       "ok": true,
-      "detail": "HTTP 200, 3,175 KB in 38 ms"
+      "detail": "HTTP 200, 3,175 KB in 114 ms"
     },
     {
       "name": "Amazon company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
       "ok": true,
-      "detail": "HTTP 200, 4,447 KB in 22 ms"
+      "detail": "HTTP 200, 4,447 KB in 239 ms"
     },
     {
       "name": "Meta Platforms company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json",
       "ok": true,
-      "detail": "HTTP 200, 2,745 KB in 45 ms"
+      "detail": "HTTP 200, 2,745 KB in 572 ms"
     },
     {
       "name": "LiveOne, Inc. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001491419.json",
       "ok": true,
-      "detail": "HTTP 200, 2,510 KB in 236 ms"
+      "detail": "HTTP 200, 2,510 KB in 290 ms"
     },
     {
       "name": "NEUROONE MEDICAL TECHNOLOGIES Corp company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001500198.json",
       "ok": true,
-      "detail": "HTTP 200, 1,595 KB in 74 ms"
+      "detail": "HTTP 200, 1,595 KB in 207 ms"
     },
     {
       "name": "DEERE & CO company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000315189.json",
       "ok": true,
-      "detail": "HTTP 200, 5,218 KB in 63 ms"
+      "detail": "HTTP 200, 5,218 KB in 278 ms"
     },
     {
       "name": "CITIUS ONCOLOGY, INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001851484.json",
       "ok": true,
-      "detail": "HTTP 200, 354 KB in 17 ms"
+      "detail": "HTTP 200, 354 KB in 187 ms"
     },
     {
       "name": "ADOBE INC. company facts",
       "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json",
       "ok": true,
-      "detail": "HTTP 200, 4,233 KB in 30 ms"
+      "detail": "HTTP 200, 4,233 KB in 344 ms"
     }
   ],
   "files": [
