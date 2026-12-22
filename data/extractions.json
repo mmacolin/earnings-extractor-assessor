@@ -3143,5 +3143,132 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/exhibit991-earningsrelea.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000098/0001482541-26-000098-index.htm",
     "saved_at": "2026-12-17T06:08:55+08:00"
+  },
+  {
+    "cik": "876167",
+    "company": "PROGRESS SOFTWARE CORP /MA",
+    "accession": "0000876167-26-000145",
+    "release_date": "2026-12-17",
+    "period_end": "2026-11-30",
+    "period_label": "quarter ended 30 November 2026",
+    "figures": {
+      "revenue": {
+        "value": 288,
+        "unit": "USD millions",
+        "quote": "Fourth quarter revenue is expected to be approximately $288 million, compared with guidance of $297 million to $305 million"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": {
+        "value": -0.74,
+        "unit": "USD per share",
+        "quote": "GAAP diluted earnings per share | $ | (0.74)"
+      }
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CFO says fourth quarter revenue, still a preliminary estimate, is expected to fall short of expectations.",
+        "quote": "Although we are disappointed that our fourth quarter revenue is estimated to fall short of expectations"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO expects non-GAAP operating margin, non-GAAP earnings per share and free cash flow above prior guidance.",
+        "quote": "we expect to deliver non-GAAP operating margin, non-GAAP earnings per share and free cash flow above our prior guidance for the fourth quarter and fiscal year"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "GAAP earnings per share for the quarter and the year are expected to be below prior guidance, mainly because of certain fourth quarter charges.",
+        "quote": "GAAP earnings per share for the fiscal fourth quarter and for fiscal 2026 are also expected to be below our prior guidance, primarily due to certain charges in the fourth quarter"
+      },
+      {
+        "id": "M4",
+        "topic": "other",
+        "claim": "The CEO says some sales cycles lengthened and customers looked harder at spending in the quarter.",
+        "quote": "we saw some lengthened sales cycles and increased scrutiny of spending by customers in Q4"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CFO is \"disappointed\" by the revenue shortfall, but expects non-GAAP margin, non-GAAP earnings per share and free cash flow above prior guidance."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/876167-0000876167-26-000145.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/exhibit991-q42026earningsp.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/876167/000087616726000145/0000876167-26-000145-index.htm",
+    "saved_at": "2026-12-23T06:08:44+08:00"
+  },
+  {
+    "cik": "886128",
+    "company": "FUELCELL ENERGY INC",
+    "accession": "0001104659-26-138076",
+    "release_date": "2026-12-17",
+    "period_end": "2026-10-31",
+    "period_label": "quarter ended 31 October 2026",
+    "figures": {
+      "revenue": {
+        "value": 52.691,
+        "unit": "USD millions",
+        "quote": "Total revenues | 52,691"
+      },
+      "operating_income": {
+        "value": -51.095,
+        "unit": "USD millions",
+        "quote": "Loss from operations | (51,095)"
+      },
+      "net_income": {
+        "value": -48.435,
+        "unit": "USD millions",
+        "quote": "Net loss attributable to FuelCell Energy, Inc. | (48,435)"
+      },
+      "diluted_eps": {
+        "value": -0.62,
+        "unit": "USD per share",
+        "quote": "Net loss per share attributable to common stockholders | $ | (0.62)"
+      }
+    },
+    "guidance": {
+      "text": "For the first quarter of fiscal 2027, the company expects revenue of $20 million to $24 million and Adjusted EBITDA of $(24) million to $(21) million.",
+      "quote": "For the first quarter of fiscal 2027, FuelCell Energy expects revenue in the range of $20 million to $24 million and Adjusted EBITDA in the range of $(24) million to $(21) million."
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "Fourth quarter revenue fell 4% from a year earlier, mainly on lower generation, service and advanced technologies revenue.",
+        "quote": "Fourth quarter revenue of $52.7 million decreased 4% from the comparable prior year quarter, primarily due to lower generation revenue from lower operating output and lower service and advanced technologies contract revenue"
+      },
+      {
+        "id": "M2",
+        "topic": "margins",
+        "claim": "The CFO says current product costs and production volumes continued to weigh on gross margins in fiscal 2026.",
+        "quote": "Our fiscal 2026 results reflect the continued impact of current product costs and production volumes on gross margins."
+      },
+      {
+        "id": "M3",
+        "topic": "other",
+        "claim": "The CEO says the company ended the year with more than $4 billion of committed and awarded capacity backlog.",
+        "quote": "ended the year with more than $4 billion of committed and awarded capacity backlog"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The company expects first quarter revenue to be lower than both a year earlier and the previous quarter.",
+        "quote": "The Company expects revenue to be lower in the first quarter on a year-over-year and sequential basis"
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO cites \"meaningful progress\" but says \"We have more work to do\"; the CFO points to the continued impact of product costs on gross margins."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/886128-0001104659-26-138076.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm",
+    "saved_at": "2026-12-23T06:08:44+08:00"
   }
 ]
