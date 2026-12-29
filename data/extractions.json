@@ -3270,5 +3270,112 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/fcel-ex99d1.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/886128/000110465926138076/0001104659-26-138076-index.htm",
     "saved_at": "2026-12-23T06:08:44+08:00"
+  },
+  {
+    "cik": "1851484",
+    "company": "CITIUS ONCOLOGY, INC.",
+    "accession": "0001213900-26-132617",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "fiscal year ended 30 September 2026",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "The company expects its available funds, with funding from Citius Pharma and the December 2026 financings, to cover operations through March 2027.",
+      "quote": "Available funds, together with funding from Citius Pharma and after giving effect to the December 2026 financings, are expected to be sufficient to fund operations through March 2027"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says LYMPHIR brought in $9.2 million of revenue in less than one full year on the market.",
+        "quote": "Available beginning December 2025, LYMPHIR generated $9.2 million in revenue in less than one full year on the market."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The CEO says wholesalers bought more LYMPHIR in October and November than in the whole fiscal fourth quarter of 2026.",
+        "quote": "Orders have increased since the team was deployed in August, and wholesalers purchased more LYMPHIR in October and November than in the entire fiscal fourth quarter of 2026."
+      },
+      {
+        "id": "M3",
+        "topic": "costs",
+        "claim": "The company reports that general and administrative expenses rose to $37.3 million for the fiscal year, from $8.8 million the year before.",
+        "quote": "G&A expenses of $37.3 million for the year ended September 30, 2026, compared to $8.8 million for the year ended September 30, 2025"
+      },
+      {
+        "id": "M4",
+        "topic": "outlook",
+        "claim": "The CEO says the priorities for fiscal 2027 are to broaden the use of LYMPHIR, supported by the December financing and continued sales growth.",
+        "quote": "supported by the $7.0 million in gross proceeds we raised in December and continued growth in LYMPHIR sales"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says fiscal 2026 \"established Citius Oncology as a commercial company\" and speaks of rising orders and momentum that \"continues\"."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1851484-0001213900-26-132617.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/ea031640401ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026132617/0001213900-26-132617-index.htm",
+    "saved_at": "2026-12-30T06:08:52+08:00"
+  },
+  {
+    "cik": "783412",
+    "company": "DAILY JOURNAL CORP",
+    "accession": "0001437749-26-040702",
+    "release_date": "2026-12-23",
+    "period_end": "2026-09-30",
+    "period_label": "quarter ended 30 September 2026",
+    "figures": {
+      "revenue": {
+        "value": 27.0,
+        "unit": "USD millions",
+        "quote": "Total consolidated revenue for the fourth quarter of fiscal 2026 was $27.0 million, a 5.1% decrease from the $28.4 million reported in the prior-year quarter"
+      },
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [
+      {
+        "id": "M1",
+        "topic": "revenue",
+        "claim": "The CEO says both operating businesses grew their revenues in fiscal 2026 and that cash from operations rose substantially.",
+        "quote": "Both of our operating businesses grew their revenues, we generated substantially more cash from operations, and we continued to invest in modernizing our products, systems and organizational capabilities."
+      },
+      {
+        "id": "M2",
+        "topic": "revenue",
+        "claim": "The company says fourth-quarter revenue fell because of lower consulting revenue at Journal Technologies than in a strong prior-year quarter.",
+        "quote": "reflecting lower consulting revenue at Journal Technologies compared with a strong prior-year quarter"
+      },
+      {
+        "id": "M3",
+        "topic": "profit",
+        "claim": "The CEO says net results were materially affected by market-value changes in the investment portfolio, not by the operating businesses.",
+        "quote": "our consolidated reported net results were materially impacted by mark-to-market changes in our investment portfolio, which reflects broad market movements rather than the underlying performance of our operating businesses"
+      },
+      {
+        "id": "M4",
+        "topic": "profit",
+        "claim": "The company reports that income from operations rose to $11.1 million in fiscal 2026, from $9.5 million in fiscal 2025.",
+        "quote": "Consolidated income from operations for fiscal 2026 was $11.1 million, compared to $9.5 million in fiscal 2025."
+      }
+    ],
+    "tone": {
+      "label": "balanced",
+      "reason": "The CEO describes \"another year of good progress\" but adds \"although not without its challenges\", and says portfolio changes materially affected net results."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/783412-0001437749-26-040702.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
+    "saved_at": "2026-12-30T06:08:52+08:00"
   }
 ]
