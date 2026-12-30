@@ -3377,5 +3377,74 @@
     "press_release_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/ex_1012224.htm",
     "filing_url": "https://www.sec.gov/Archives/edgar/data/783412/000143774926040702/0001437749-26-040702-index.htm",
     "saved_at": "2026-12-30T06:08:52+08:00"
+  },
+  {
+    "cik": "1785530",
+    "company": "Werewolf Therapeutics, Inc.",
+    "accession": "0001193125-26-513492",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "no quarter given: exhibit 99.1 announces a merger closing",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": {
+      "text": "The company expects its cash, cash equivalents and short-term investments, including the private placement, to last into the second half of 2029.",
+      "quote": "with cash runway into the second half of 2029"
+    },
+    "management": [
+      {
+        "id": "M1",
+        "topic": "other",
+        "claim": "The CEO of Ambros says the merger and financing let the company focus only on bringing neridronate to patients with CRPS-1.",
+        "quote": "Completing this merger and financing allows us to focus exclusively on bringing neridronate to patients living with CRPS-1, who today have no FDA-approved pharmacological therapies to treat this debilitating disease."
+      },
+      {
+        "id": "M2",
+        "topic": "outlook",
+        "claim": "The CEO says the company is positioned to take its Phase 3 trial through topline data and a potential NDA submission.",
+        "quote": "With the support of a syndicate of leading healthcare investors, we are positioned to advance our pivotal Phase 3 CRPS-RISE trial through topline data and a potential NDA submission"
+      },
+      {
+        "id": "M3",
+        "topic": "outlook",
+        "claim": "The company expects a balance sheet of about $250 million to fund operations into the second half of 2029.",
+        "quote": "Strengthened balance sheet totaling approximately $250 million expected to fund operations into 2H29"
+      }
+    ],
+    "tone": {
+      "label": "positive",
+      "reason": "The CEO says the company is positioned to advance its pivotal trial and believes neridronate has the potential to be transformative."
+    },
+    "picked_from_radar": true,
+    "source_file": "sources/1785530-0001193125-26-513492.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/d215333dex991.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526513492/0001193125-26-513492-index.htm",
+    "saved_at": "2026-12-31T06:08:51+08:00"
+  },
+  {
+    "cik": "2028834",
+    "company": "21Shares Solana Staking ETF",
+    "accession": "0001213900-26-133568",
+    "release_date": "2026-12-29",
+    "period_end": "2026-09-30",
+    "period_label": "no quarter given: exhibit 99.1 announces the closure of the fund",
+    "figures": {
+      "revenue": null,
+      "operating_income": null,
+      "net_income": null,
+      "diluted_eps": null
+    },
+    "guidance": null,
+    "management": [],
+    "tone": null,
+    "picked_from_radar": true,
+    "source_file": "sources/2028834-0001213900-26-133568.txt",
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/ea031672601ex99-1.htm",
+    "filing_url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133568/0001213900-26-133568-index.htm",
+    "saved_at": "2026-12-31T06:08:51+08:00"
   }
 ]
